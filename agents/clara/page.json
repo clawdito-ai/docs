@@ -341,14 +341,14 @@
         },
         {
           "type": "image",
-          "src": "images/panel-calendario-semana-v1.webp",
+          "src": "images/panel-calendario-semana-v2.webp",
           "alt": {
-            "en": "Panel screen: weekly calendar view, with the menu Channels, Agent, Model, Status, Payments, Chats, Calendar and Docs.",
-            "es": "Pantalla del panel: calendario en vista semanal, con el menú Canales, Agente, Modelo, Estado, Pagos, Chats, Calendario y Docs."
+            "en": "Panel screen: the week's calendar, almost full. Confirmed appointments are green and those still to be confirmed are blue, only on days that have not arrived yet.",
+            "es": "Pantalla del panel: calendario de la semana casi completo. Los turnos confirmados se ven en verde y los que falta confirmar, en azul, solo en los días que todavía no llegaron."
           },
           "caption": {
-            "en": "Real panel screen, with no appointments loaded.",
-            "es": "Pantalla real del panel, sin turnos cargados."
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
+            "es": "Pantalla real del panel con datos de demostración."
           }
         },
         {
