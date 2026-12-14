@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "slug": "farm-examples",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "How to read these examples",
+        "es": "Cómo leer estos ejemplos"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "This page shows, situation by situation, how livestock records are kept by chatting on WhatsApp.",
+            "es": "Esta página muestra, situación por situación, cómo se lleva el registro de hacienda conversando por WhatsApp."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Each example starts with the situation and continues with the full conversation.",
+              "es": "Cada ejemplo arranca con la situación y sigue con la conversación completa."
+            },
+            {
+              "en": "Names, dates and numbers are made up.",
+              "es": "Los nombres, las fechas y los números son inventados."
+            },
+            {
+              "en": "Images that contain text are in Spanish.",
+              "es": "Las imágenes con texto están en español."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Recording a movement",
+        "es": "Cargar un movimiento"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "You write the way you speak. Simple things are recorded right away, and the reply says how each paddock ended up.",
+            "es": "Se escribe como se habla. Lo simple se anota en el momento, y la respuesta dice cómo quedó cada lote."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-movimiento-simple.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager says he moved bulls from one paddock to another and that a cow died; the assistant records both and says how each paddock ended up.",
+            "es": "Conversación de WhatsApp: el encargado avisa que pasó toros de un lote a otro y que murió una vaca; el asistente anota ambos y dice cómo quedó cada lote."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "If a detail is missing, it asks before recording.",
+            "es": "Si falta un dato, lo pide antes de anotar."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-compra.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager records a purchase, the assistant asks for the supplier and then which herd the animals belong to.",
+            "es": "Conversación de WhatsApp: el encargado carga una compra, el asistente pregunta el proveedor y después a qué rodeo pertenecen los animales."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-venta.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager records a sale with two categories and then asks for a count adjustment.",
+            "es": "Conversación de WhatsApp: el encargado carga una venta con dos categorías y después pide un ajuste de conteo."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Voice messages are recorded just like text.",
+            "es": "Los audios se cargan igual que un texto."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-audio.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager asks by voice to move a herd, the assistant warns that two herds would be merged, the manager corrects the paddock and the movement is recorded.",
+            "es": "Conversación de WhatsApp: el encargado pide por audio mover un rodeo, el asistente advierte que se juntarían dos rodeos, el encargado corrige el lote y el movimiento se anota."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-lluvia.webp",
+          "alt": {
+            "en": "WhatsApp conversation: early in the morning the manager dictates last night's rainfall and a strip change; the assistant records both.",
+            "es": "Conversación de WhatsApp: a la mañana temprano el encargado dicta la lluvia de la noche y un cambio de lonja; el asistente anota ambos."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Checks that prevent errors",
+        "es": "Controles que evitan errores"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The assistant does not record what does not add up. Stock never goes negative, it detects repeated entries and it never creates a paddock or category on its own.",
+            "es": "El asistente no anota lo que no cierra. El stock nunca queda en negativo, detecta cargas repetidas y nunca crea por su cuenta un lote o una categoría que no existe."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-stock-no-cierra.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager asks for a category change in an empty paddock, the assistant says there is no stock and the manager corrects the paddock.",
+            "es": "Conversación de WhatsApp: el encargado pide un cambio de categoría en un lote vacío, el asistente avisa que no hay stock y el encargado corrige el lote."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "To delete or to confirm something sensitive, it shows exactly what it is about to do and waits for a Yes or a No.",
+            "es": "Para borrar o para confirmar algo delicado, muestra exactamente qué va a hacer y espera un Sí o un No."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-borrar-botones.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager asks to delete a movement, the assistant shows the exact movement with Yes and No buttons, and deletes it on Yes.",
+            "es": "Conversación de WhatsApp: el encargado pide borrar un movimiento, el asistente muestra el movimiento exacto con botones Sí y No, y lo elimina al recibir el Sí."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It only deals with livestock records. If something is outside that scope, it says so.",
+            "es": "Solo se ocupa de la hacienda. Lo que queda fuera de ese tema, lo dice."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-fuera-de-tema.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager asks for something unrelated to livestock, the assistant explains it is out of scope and then records a birth.",
+            "es": "Conversación de WhatsApp: el encargado pide algo ajeno a la hacienda, el asistente explica que queda fuera de su alcance y después anota un nacimiento."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Checking without opening the panel",
+        "es": "Consultar sin entrar al panel"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Stock can also be requested on WhatsApp.",
+            "es": "El stock también se puede pedir por WhatsApp."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-consulta-stock.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the owner asks how many animals are on a farm and whether there were deaths this month; the assistant answers with the breakdown.",
+            "es": "Conversación de WhatsApp: el dueño pregunta cuántos animales hay en un campo y si hubo muertes en el mes; el asistente responde con el detalle."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        }
+      ]
+    }
+  ]
+}

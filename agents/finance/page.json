@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "slug": "finance",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "In a nutshell",
+        "es": "En pocas palabras"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It is an assistant that helps two people run their household finances under a clear agreement: which share of income goes to shared expenses, which to each person's own spending and which to savings. You write to it on Telegram as you would to a person, and a panel shows how the month is going.",
+            "es": "Es un asistente para que dos personas lleven las finanzas de su casa con un acuerdo claro: qué parte de lo que entra va a gastos comunes, cuál a los gustos de cada uno y cuál a ahorro. Se le escribe por Telegram como a una persona, y un panel muestra cómo viene el mes."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/como-funciona.webp",
+          "alt": {
+            "en": "Diagram: each person writes in the group, the assistant records, the system calculates and the panel shows the result.",
+            "es": "Esquema: cada uno escribe en el grupo, el asistente anota, el sistema calcula y el panel muestra el resultado."
+          },
+          "caption": {
+            "en": "Illustration.",
+            "es": "Ilustración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It is currently a pilot for personal use.",
+            "es": "Hoy es un piloto de uso propio."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Images that contain text are in Spanish.",
+            "es": "Las imágenes con texto están en español."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Who it helps",
+        "es": "A quién ayuda"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "A couple who share expenses and do not want to argue about money or maintain a spreadsheet. Each contributes to shared costs in proportion to what they earn, has their own amount to spend with no questions asked, and both can see whether they are saving what they set out to.",
+            "es": "A una pareja que comparte gastos y no quiere discutir por plata ni mantener una planilla. Cada uno aporta a lo común en proporción a lo que gana, tiene un monto propio para gastar sin dar explicaciones, y los dos ven si están ahorrando lo que se propusieron."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/el-acuerdo.webp",
+          "alt": {
+            "en": "Diagram of the agreement: shared expenses, personal spending and savings.",
+            "es": "Esquema del acuerdo: gastos comunes, gustos y ahorro."
+          },
+          "caption": {
+            "en": "Illustration.",
+            "es": "Ilustración."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Benefits",
+        "es": "Beneficios"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Recording an expense takes one message, right when it happens.",
+              "es": "Anotar un gasto lleva un mensaje, en el momento en que ocurre."
+            },
+            {
+              "en": "Each person knows how much they have left, without asking the other.",
+              "es": "Cada uno sabe cuánto le queda para gastar, sin preguntarle al otro."
+            },
+            {
+              "en": "Contributions to shared costs are proportional to each income and the panel shows whether they are balanced.",
+              "es": "El aporte a lo común es proporcional al ingreso de cada uno y el panel muestra si está parejo."
+            },
+            {
+              "en": "The panel flags whether, at the current pace, the month will end over target.",
+              "es": "El panel avisa si, al ritmo actual, el mes termina por encima del objetivo."
+            },
+            {
+              "en": "The numbers are calculated by the system, not the language model: no made-up arithmetic.",
+              "es": "Los números los calcula el sistema, no el modelo de lenguaje: no hay cuentas inventadas."
+            },
+            {
+              "en": "Each person can only record under their own name: identity is taken from who sends the message.",
+              "es": "Cada uno solo puede anotar a su nombre: la identidad se toma de quién envía el mensaje."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What a conversation looks like",
+        "es": "Cómo es una conversación"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Each person writes what they spent in the Telegram group, right then. The assistant records it under the sender's name.",
+            "es": "Cada uno escribe en el grupo de Telegram lo que gastó, en el momento. El asistente lo anota a nombre de quien lo envió."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-gasto.webp",
+          "alt": {
+            "en": "Telegram conversation: two people record a supermarket expense and a fuel expense, and the assistant confirms each.",
+            "es": "Conversación de Telegram: dos personas anotan un gasto de supermercado y uno de nafta, y el asistente confirma cada uno."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "You can also ask it questions. The answer comes from the system's calculations.",
+            "es": "También se le pregunta. La respuesta sale de los cálculos del sistema."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-consulta.webp",
+          "alt": {
+            "en": "Telegram conversation: each person asks how much they have left for personal spending and the assistant answers with the amount and how the month is going.",
+            "es": "Conversación de Telegram: cada persona pregunta cuánto le queda para gustos y el asistente responde con el monto y cómo viene el mes."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are more step-by-step examples on the “Finance: examples” page.",
+            "es": "Hay más ejemplos, paso a paso, en la página «Finanzas: ejemplos»."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The panel",
+        "es": "El panel"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The panel works on a computer and on a phone, and updates on its own with what is recorded on Telegram.",
+            "es": "El panel funciona en la computadora y en el celular, y se actualiza solo con lo que se anota por Telegram."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-resumen.webp",
+          "alt": {
+            "en": "Summary screen: how much is left for personal spending, how much for shared expenses and rent, how savings are going and how much each person put into the shared account.",
+            "es": "Pantalla Resumen: cuánto queda para gustos, cuánto queda para gastos comunes y alquiler, cómo viene el ahorro y cuánto puso cada uno en la cuenta común."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-resumen-movil.webp",
+          "alt": {
+            "en": "The Summary screen on a phone.",
+            "es": "La pantalla Resumen en el celular."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Summary: how much is left to spend and how savings are going.",
+              "es": "Resumen: cuánto queda para gastar y cómo viene el ahorro."
+            },
+            {
+              "en": "Movements: everything recorded, with filters.",
+              "es": "Movimientos: todo lo anotado, con filtros."
+            },
+            {
+              "en": "Income: what each person earned and how it is split.",
+              "es": "Ingresos: lo que cobró cada uno y cómo se reparte."
+            },
+            {
+              "en": "Savings and Net worth: what has been accumulated, what they have and what they owe.",
+              "es": "Ahorro y Patrimonio: lo acumulado, lo que tienen y lo que deben."
+            },
+            {
+              "en": "Statistics and Targets: month-by-month evolution and the percentages of the agreement.",
+              "es": "Estadísticas y Objetivos: la evolución mes a mes y los porcentajes del acuerdo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are more step-by-step examples on the “Finance: examples” page.",
+            "es": "Hay más ejemplos, paso a paso, en la página «Finanzas: ejemplos»."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What you can configure",
+        "es": "Qué podés configurar"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "The percentages of the agreement.",
+              "es": "Los porcentajes del acuerdo."
+            },
+            {
+              "en": "Which dollar exchange rate is used to convert expenses.",
+              "es": "Con qué cotización del dólar se convierten los gastos."
+            },
+            {
+              "en": "The accounts, assets and debts that make up net worth.",
+              "es": "Las cuentas, bienes y deudas que forman el patrimonio."
+            },
+            {
+              "en": "The link between each person and their Telegram user.",
+              "es": "La vinculación de cada persona con su usuario de Telegram."
+            },
+            {
+              "en": "Optional: automatic reading of investment balances.",
+              "es": "Opcional: lectura automática de saldos de inversiones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What it does not do",
+        "es": "Lo que no hace"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "It works over Telegram. It has no WhatsApp channel.",
+              "es": "Funciona por Telegram. No tiene WhatsApp."
+            },
+            {
+              "en": "It is designed for a two-person household.",
+              "es": "Está pensado para una casa de dos personas."
+            },
+            {
+              "en": "It does not connect to banks or read card statements: expenses are recorded by hand.",
+              "es": "No se conecta a bancos ni lee resúmenes de tarjeta: los gastos se anotan."
+            },
+            {
+              "en": "The dollar exchange rate and the investment connectors are specific to Argentina.",
+              "es": "La cotización del dólar y los conectores de inversiones son propios de Argentina."
+            },
+            {
+              "en": "It does not give investment advice.",
+              "es": "No da consejos de inversión."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Getting started",
+        "es": "Cómo empezar"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It is not available to install yet. It is the smallest agent in the family and the one that serves as the basis for the template other agents will be built from.",
+            "es": "Todavía no está disponible para instalar. Es el agente más chico de la familia y el que sirve de base para la plantilla con la que se van a construir otros."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "A Telegram bot and a group with both people.",
+              "es": "Un bot de Telegram y un grupo con las dos personas."
+            },
+            {
+              "en": "A key from a language model provider.",
+              "es": "Una clave de un proveedor de modelos de lenguaje."
+            },
+            {
+              "en": "A server with Docker and a PostgreSQL database.",
+              "es": "Un servidor con Docker y una base de datos PostgreSQL."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Security",
+        "es": "Seguridad"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The assistant cannot run commands or read files on the server: it only uses a closed set of 20 tools. It has 101 automated tests.",
+            "es": "El asistente no puede ejecutar comandos ni leer archivos del servidor: solo usa un conjunto cerrado de 20 herramientas. Tiene 101 pruebas automáticas."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Support and community",
+        "es": "Soporte y comunidad"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clawdito is a project of industry-specific agents. Whoever builds an agent maintains it; whoever implements it installs and configures it for specific businesses; the business uses it. The community rules are at https://github.com/clawdito-ai",
+            "es": "Clawdito es un proyecto de agentes por rubro. Quien construye un agente lo mantiene; quien lo implementa lo instala y lo configura para negocios concretos; el negocio lo usa. Las reglas de la comunidad están en https://github.com/clawdito-ai"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "schema": 1,
+  "slug": "clara-examples",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "How to read these examples",
+        "es": "Cómo leer estos ejemplos"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "This page gathers the most common situations at a practice and shows how Clara handles them on WhatsApp, and how the dentist works with Clawdito on Telegram.",
+            "es": "Esta página reúne las situaciones más comunes de un consultorio y muestra cómo las resuelve Clara por WhatsApp, y cómo trabaja la profesional con Clawdito por Telegram."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Each example starts with the situation and continues with the full conversation.",
+              "es": "Cada ejemplo arranca con la situación y sigue con la conversación completa."
+            },
+            {
+              "en": "Names, dates and numbers are made up.",
+              "es": "Los nombres, las fechas y los números son inventados."
+            },
+            {
+              "en": "Images that contain text are in Spanish.",
+              "es": "Las imágenes con texto están en español."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Booking an appointment",
+        "es": "Pedir un turno"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The patient writes however they like. Clara asks for the missing details, offers the first available times and records the appointment. It respects working days and hours, the duration of each type of visit and the rules set by the practice.",
+            "es": "El paciente escribe como le sale. Clara pide los datos que faltan, ofrece los primeros horarios disponibles y registra el turno. Respeta los días y horarios de atención, la duración de cada tipo de atención y las reglas que cargó el consultorio."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-primera-vez.webp",
+          "alt": {
+            "en": "WhatsApp conversation: on a Sunday night a new patient asks for an appointment, Clara asks for her details, offers two times, records the appointment and sends the location.",
+            "es": "Conversación de WhatsApp: un domingo a la noche una paciente nueva pide una consulta, Clara le pide sus datos, le ofrece dos horarios, registra el turno y le envía la ubicación."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "With a returning patient the exchange is shorter: Clara recognises them by their number.",
+            "es": "Con un paciente que ya se atendió, el trámite es más corto: Clara lo reconoce por su número."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-paciente-conocido.webp",
+          "alt": {
+            "en": "WhatsApp conversation: a returning patient asks for an appointment, Clara offers three times and records the chosen one.",
+            "es": "Conversación de WhatsApp: un paciente conocido pide turno, Clara le ofrece tres horarios y registra el elegido."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "If the patient asks for a time when the practice is closed, Clara explains and offers the closest option.",
+            "es": "Si el paciente pide un horario en que el consultorio no atiende, Clara lo explica y ofrece lo más cercano."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-horario-limite.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the patient asks for 18:00, Clara replies that appointments run until 17:00 and offers the latest available time.",
+            "es": "Conversación de WhatsApp: el paciente pide un turno a las 18, Clara responde que los turnos llegan hasta las 17 y ofrece el horario más tarde disponible."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Reminders, changes and cancellations",
+        "es": "Recordar, cambiar y cancelar"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The day before each appointment a reminder goes out. The patient replies in the same message: they confirm, ask to change it or cancel it.",
+            "es": "El día anterior a cada turno sale un recordatorio. El paciente responde en el mismo mensaje: confirma, pide cambiarlo o lo cancela."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-recordatorio.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the reminder for tomorrow's appointment arrives, the patient confirms and Clara records it.",
+            "es": "Conversación de WhatsApp: llega el recordatorio del turno de mañana, la paciente responde que confirma y Clara lo registra."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-reprogramar.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the patient replies RESCHEDULE to the reminder, Clara offers two options, the patient changes her mind and the appointment is moved to the new day.",
+            "es": "Conversación de WhatsApp: la paciente responde REPROGRAMAR al recordatorio, Clara le ofrece dos opciones, la paciente cambia de idea y el turno queda en el nuevo día."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clara understands voice messages. A last-minute cancellation frees the slot instantly.",
+            "es": "Clara entiende los audios. Una cancelación sobre la hora deja el horario libre al instante."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-audio-cancelar.webp",
+          "alt": {
+            "en": "WhatsApp conversation: a patient says in a voice message that she cannot make it, Clara cancels the appointment and offers times for the following week.",
+            "es": "Conversación de WhatsApp: una paciente avisa por audio que no llega, Clara cancela el turno y le ofrece horarios para la semana siguiente."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "If the patient does not confirm, they get a second notice in the afternoon. If there is still no reply, the appointment is cancelled in the evening, they are told, and the slot becomes available to someone else.",
+            "es": "Si el paciente no confirma, recibe un segundo aviso por la tarde. Si sigue sin responder, a la noche el turno se cancela, se le avisa y el horario queda para otra persona."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Making use of released slots",
+        "es": "Aprovechar los horarios que se liberan"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "When an appointment is cancelled, the system offers that time to other patients: first those on the waiting list, then those whose appointment is furthest away. The patient accepts by replying with the day and time, and keeps their original appointment until then.",
+            "es": "Cuando un turno se cancela, el sistema ofrece ese horario a otros pacientes: primero a quienes están en lista de espera, después a quienes tienen el turno más lejos. El paciente acepta respondiendo con el día y la hora, y conserva su turno original hasta ese momento."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-turno-liberado.webp",
+          "alt": {
+            "en": "WhatsApp conversation: Clara tells a patient that an earlier slot has opened up, the patient accepts and the appointment is moved forward.",
+            "es": "Conversación de WhatsApp: Clara le avisa a un paciente que se liberó un turno antes del suyo, el paciente lo acepta y el turno se adelanta."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Offers go out between 9 and 19.",
+              "es": "Las ofertas salen entre las 9 y las 19."
+            },
+            {
+              "en": "Each offer is valid for one hour.",
+              "es": "Cada oferta vale una hora."
+            },
+            {
+              "en": "If the patient says they cannot make it, they keep their appointment and Clara takes it into account so as not to insist.",
+              "es": "Si el paciente dice que no puede, conserva su turno y Clara lo tiene en cuenta para no insistir."
+            },
+            {
+              "en": "This feature can be turned off.",
+              "es": "Esta función se puede apagar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "When the question is not for Clara",
+        "es": "Cuando la consulta no es para Clara"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clara does not diagnose, prescribe or recommend treatments. When a question is clinical or beyond what she has on file, she hands it over: the question reaches the practice's Telegram group and the dentist's answer goes back to the patient on WhatsApp.",
+            "es": "Clara no diagnostica, no receta ni aconseja tratamientos. Cuando la pregunta es clínica o excede lo que tiene cargado, la deriva: la consulta llega al grupo de Telegram del consultorio y la respuesta de la profesional vuelve al paciente por WhatsApp."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-deriva.webp",
+          "alt": {
+            "en": "WhatsApp conversation: a patient asks a clinical question, Clara says she has asked the dentist and later relays the answer.",
+            "es": "Conversación de WhatsApp: un paciente hace una pregunta clínica, Clara le dice que la consultó con la doctora y más tarde le transmite la respuesta."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clara shares the insurance plans, payment methods and prices that the practice entered, and nothing beyond that.",
+            "es": "Clara informa las coberturas, los medios de pago y los precios que el consultorio cargó, y nada más que eso."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-cobertura.webp",
+          "alt": {
+            "en": "WhatsApp conversation: a patient asks about an insurance plan the practice does not take and Clara offers a private appointment.",
+            "es": "Conversación de WhatsApp: un paciente pregunta por una obra social que el consultorio no atiende y Clara le ofrece atenderse como particular."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Someone at the practice can take over any conversation from the panel. While they have it, Clara stays out.",
+            "es": "Una persona del consultorio puede tomar cualquier conversación desde el panel. Mientras la tiene, Clara no interviene."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-toma-control.webp",
+          "alt": {
+            "en": "WhatsApp conversation: a patient sends an X-ray, someone at the practice takes over the conversation and replies instead of Clara.",
+            "es": "Conversación de WhatsApp: una paciente envía una radiografía, una persona del consultorio toma la conversación y responde en lugar de Clara."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The dentist with Clawdito, on Telegram",
+        "es": "La profesional con Clawdito, por Telegram"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Every evening the next day's agenda arrives, plus a notice for each appointment left unconfirmed.",
+            "es": "Cada noche llega la agenda del día siguiente, y un aviso por cada turno que quedó sin confirmar."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/tg-agenda-manana.webp",
+          "alt": {
+            "en": "Telegram message with tomorrow's agenda: four appointments with time, patient and reason, and a notice about one unconfirmed appointment.",
+            "es": "Mensaje de Telegram con la agenda de mañana: cuatro turnos con horario, paciente y motivo, y un aviso de un turno sin confirmar."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Questions that Clara hands over are answered from the same group.",
+            "es": "Las consultas que Clara deriva se responden desde el mismo grupo."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/tg-consulta-derivada.webp",
+          "alt": {
+            "en": "Telegram conversation: Clawdito relays a patient's question, the dentist answers and Clawdito confirms it was sent on WhatsApp.",
+            "es": "Conversación de Telegram: Clawdito transmite la consulta de un paciente, la profesional responde y Clawdito confirma que la envió por WhatsApp."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Extra appointments are always the dentist's decision. Clara never books on top of another appointment on her own.",
+            "es": "Los sobreturnos los decide siempre la profesional. Clara nunca agenda encima de otro turno por su cuenta."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/tg-sobreturno.webp",
+          "alt": {
+            "en": "Telegram conversation: Clawdito reports a patient in pain, the dentist names two extra-appointment times and later a notice arrives that the patient accepted.",
+            "es": "Conversación de Telegram: Clawdito avisa de un paciente con dolor, la profesional indica dos horarios de sobreturno y más tarde llega el aviso de que el paciente aceptó."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clara's settings can be changed with a message. Changes are shown before being applied and are kept in a history that can be restored.",
+            "es": "La configuración de Clara se puede cambiar con un mensaje. Los cambios se muestran antes de aplicarse y quedan en un historial que se puede restaurar."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/tg-cambiar-config.webp",
+          "alt": {
+            "en": "Telegram conversation: the dentist asks to change Friday's hours, Clawdito shows before and after, and applies it once she says yes.",
+            "es": "Conversación de Telegram: la profesional pide cambiar el horario del viernes, Clawdito muestra el antes y el después, y lo aplica al recibir el sí."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/tg-programado-historial.webp",
+          "alt": {
+            "en": "Telegram conversation: the dentist schedules a message for one patient and asks for another patient's appointment history.",
+            "es": "Conversación de Telegram: la profesional programa un mensaje para una paciente y pide el historial de turnos de otro paciente."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Inside the panel",
+        "es": "El panel por dentro"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "An appointment can also be entered by hand from the calendar. The same form is used to block a time.",
+            "es": "Un turno también se puede cargar a mano desde el calendario. El mismo formulario sirve para bloquear un horario."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-nuevo-turno-v1.webp",
+          "alt": {
+            "en": "Panel screen: New appointment form with patient, reason, insurance, phone, date, time, duration and notes, and the Block time option.",
+            "es": "Pantalla del panel: formulario Nuevo turno con paciente, motivo, obra social, teléfono, fecha, hora, duración y observaciones, y la opción Bloquear horario."
+          },
+          "caption": {
+            "en": "Real panel screen, with the form empty.",
+            "es": "Pantalla real del panel, con el formulario vacío."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The Status screen shows at a glance whether the system and each channel are working.",
+            "es": "La pantalla Estado muestra de un vistazo si el sistema y cada canal están funcionando."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-estado-sistema-v1.webp",
+          "alt": {
+            "en": "Panel screen: system status, with the gateway online and the Telegram and WhatsApp channels connected.",
+            "es": "Pantalla del panel: estado del sistema, con el gateway en línea y los canales de Telegram y WhatsApp conectados."
+          },
+          "caption": {
+            "en": "Real panel screen.",
+            "es": "Pantalla real del panel."
+          }
+        }
+      ]
+    }
+  ]
+}

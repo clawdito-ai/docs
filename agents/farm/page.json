@@ -1,0 +1,449 @@
+{
+  "schema": 1,
+  "slug": "farm",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "In a nutshell",
+        "es": "En pocas palabras"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It is an assistant for keeping the livestock records of a cattle operation. The farm manager tells it on WhatsApp what happened in the field, by text or voice, and the assistant records it and keeps the stock up to date. The owner checks everything from a web panel and downloads PDF reports.",
+            "es": "Es un asistente para llevar el registro de hacienda de un establecimiento ganadero. El encargado cuenta por WhatsApp lo que pasó en el campo, por texto o por audio, y el asistente lo anota y mantiene el stock al día. El dueño consulta todo desde un panel web y baja informes en PDF."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/como-funciona.webp",
+          "alt": {
+            "en": "Diagram: the manager says what happened, the assistant records it and checks the stock, there is a single record and the owner views it in the panel.",
+            "es": "Esquema: el encargado cuenta lo que pasó, el asistente lo anota y controla el stock, queda un solo registro y el dueño lo consulta en el panel."
+          },
+          "caption": {
+            "en": "Illustration.",
+            "es": "Ilustración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It is in use at real operations in Argentina.",
+            "es": "Está en uso con establecimientos reales de Argentina."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Images that contain text are in Spanish.",
+            "es": "Las imágenes con texto están en español."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Which business it helps",
+        "es": "A qué negocio ayuda"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It is designed for an operation where the livestock log is written in a notebook or sent as messages, and someone later copies it into a spreadsheet. Between the field and the spreadsheet some movements get lost, others get duplicated, and the stock per paddock never quite adds up.",
+            "es": "Está pensado para un establecimiento donde el parte de hacienda se anota en una libreta o se manda por mensajes, y después alguien lo pasa a una planilla. Entre el campo y la planilla se pierden movimientos, se duplican otros, y el stock por lote nunca termina de cerrar."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Whoever is in the field has no time or signal for an app with forms.",
+              "es": "Quien está en el campo no tiene tiempo ni señal para una aplicación con formularios."
+            },
+            {
+              "en": "The owner wants to know how many animals there are and where, without calling anyone.",
+              "es": "El dueño quiere saber cuántos animales hay y dónde, sin llamar a nadie."
+            },
+            {
+              "en": "A data-entry error is discovered weeks later, when the count does not match.",
+              "es": "Un error de carga se descubre semanas después, cuando el conteo no coincide."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Measured benefits",
+        "es": "Beneficios medidos"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "These figures come from a small real installation, with two people entering data, over five months. They are an illustration, not an average.",
+            "es": "Estos números salen de una instalación real y chica, con dos personas cargando, durante cinco meses. Sirven de ilustración, no de promedio."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/beneficios.webp",
+          "alt": {
+            "en": "Four figures: 56% of messages outside office hours, 74 error warnings before recording, one in ten messages by voice and 659 movements entered by chat.",
+            "es": "Cuatro datos: 56 % de los mensajes fuera del horario de oficina, 74 avisos de errores antes de anotar, uno de cada diez mensajes por audio y 659 movimientos cargados por chat."
+          },
+          "caption": {
+            "en": "Aggregate data from one real installation.",
+            "es": "Datos agregados de una instalación real."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Data is entered when possible: 56% of messages arrived outside office hours, mostly early in the morning and in the late afternoon.",
+              "es": "Se carga cuando se puede: el 56 % de los mensajes llegó fuera del horario de oficina, sobre todo temprano a la mañana y a la tardecita."
+            },
+            {
+              "en": "A backlog is cleared in one sitting: a typical session had 17 messages in 45 minutes.",
+              "es": "El parte atrasado se pone al día en una sentada: una sesión típica tuvo 17 mensajes en 45 minutos."
+            },
+            {
+              "en": "Each reply says how the paddock ended up, in a median of 18 seconds.",
+              "es": "Cada respuesta dice cómo quedó el lote, en una mediana de 18 segundos."
+            },
+            {
+              "en": "It stops errors before recording them: it warned 38 times that a paddock or category did not exist and 36 times that the paddock did not have those animals.",
+              "es": "Frena errores antes de anotarlos: avisó 38 veces que un lote o una categoría no existía y 36 veces que el lote no tenía esos animales."
+            },
+            {
+              "en": "Fixing is part of the flow: 6% of records were corrected afterwards, in the same chat.",
+              "es": "Corregir es parte del flujo: el 6 % de los registros se corrigió después, por el mismo chat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What you can record",
+        "es": "Qué se puede registrar"
+      },
+      "blocks": [
+        {
+          "type": "image",
+          "src": "images/que-registra.webp",
+          "alt": {
+            "en": "Four groups: livestock movements, checks, field and breeding.",
+            "es": "Cuatro grupos: movimientos de hacienda, controles, campo y cría."
+          },
+          "caption": {
+            "en": "Illustration.",
+            "es": "Ilustración."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Purchases and sales, with quantity, counterparty and weight per head.",
+              "es": "Compras y ventas, con cantidad, contraparte y peso por cabeza."
+            },
+            {
+              "en": "Deaths, on-farm consumption, births and weanings.",
+              "es": "Muertes, consumo, nacimientos y destetes."
+            },
+            {
+              "en": "Paddock changes and transfers between farms.",
+              "es": "Cambios de lote y traslados entre campos."
+            },
+            {
+              "en": "Category changes and count adjustments.",
+              "es": "Cambios de categoría y ajustes de conteo."
+            },
+            {
+              "en": "Weighings and free-text events, such as a health treatment.",
+              "es": "Pesadas y eventos con texto libre, como un trabajo sanitario."
+            },
+            {
+              "en": "Herds, strip grazing and rest periods.",
+              "es": "Rodeos, pastoreo por lonja y descansos."
+            },
+            {
+              "en": "Rainfall and field work.",
+              "es": "Lluvia y labores."
+            },
+            {
+              "en": "Breeding cow by cow, by ear tag: service, pregnancy check, calving and weaning.",
+              "es": "Cría vaca por vaca, por caravana: servicio, tacto, parto y destete."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "You can also upload an Excel sheet with many movements at once and a farm map in KMZ or KML format.",
+            "es": "También se puede cargar una planilla de Excel con muchos movimientos juntos y un mapa del campo en formato KMZ o KML."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What a conversation looks like",
+        "es": "Cómo es una conversación"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "You write the way you speak, by text or voice. Simple things are recorded right away, and the reply says how each paddock ended up.",
+            "es": "Se escribe como se habla, por texto o por audio. Lo simple se anota en el momento, y la respuesta dice cómo quedó cada lote."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-movimiento-simple.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager says he moved bulls from one paddock to another and that a cow died; the assistant records both and says how each paddock ended up.",
+            "es": "Conversación de WhatsApp: el encargado avisa que pasó toros de un lote a otro y que murió una vaca; el asistente anota ambos y dice cómo quedó cada lote."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The assistant does not record what does not add up. Stock never goes negative, it detects repeated entries and it never creates a paddock or category on its own.",
+            "es": "El asistente no anota lo que no cierra. El stock nunca queda en negativo, detecta cargas repetidas y nunca crea por su cuenta un lote o una categoría que no existe."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-stock-no-cierra.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the manager asks for a category change in an empty paddock, the assistant says there is no stock and the manager corrects the paddock.",
+            "es": "Conversación de WhatsApp: el encargado pide un cambio de categoría en un lote vacío, el asistente avisa que no hay stock y el encargado corrige el lote."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Purchases and sales, with the questions it asks when a detail is missing.",
+              "es": "Compras y ventas, con las preguntas que hace cuando falta un dato."
+            },
+            {
+              "en": "Voice entry, rainfall and strip changes.",
+              "es": "Carga por audio, lluvia y cambios de lonja."
+            },
+            {
+              "en": "Deleting a movement with confirmation, and checking stock on WhatsApp.",
+              "es": "Borrar un movimiento con confirmación, y consultar el stock por WhatsApp."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are more step-by-step examples on the “Livestock: examples” page.",
+            "es": "Hay más ejemplos, paso a paso, en la página «Hacienda: ejemplos»."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The panel",
+        "es": "El panel"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The panel is for viewing. Livestock data is entered and corrected over WhatsApp; in the panel you look, filter and download reports. It can be installed on a phone and read offline for a day.",
+            "es": "El panel es para consultar. La hacienda se carga y se corrige por WhatsApp; en el panel se mira, se filtra y se bajan informes. Se puede instalar en el celular y leer sin conexión durante un día."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Map: the farm's paddocks with their livestock, and how it looked on another date.",
+              "es": "Mapa: los lotes del campo con su hacienda, y cómo estaba en otra fecha."
+            },
+            {
+              "en": "Livestock: stock by farm, paddock and category.",
+              "es": "Hacienda: stock por campo, lote y categoría."
+            },
+            {
+              "en": "Herds and Movements: everything recorded, with filters.",
+              "es": "Rodeos y Movimientos: todo lo registrado, con filtros."
+            },
+            {
+              "en": "Grazing, Field work, Breeding and Rainfall.",
+              "es": "Pastoreo, Labores, Servicio y Lluvia."
+            },
+            {
+              "en": "Calculation settings, users and WhatsApp numbers.",
+              "es": "Configuración de los cálculos, usuarios y números de WhatsApp."
+            },
+            {
+              "en": "Built-in user manual.",
+              "es": "Manual de uso incluido."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are two kinds of user: viewer and manager. The manager also administers users.",
+            "es": "Hay dos tipos de usuario: de consulta y gestor. El gestor, además, administra los usuarios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Reports",
+        "es": "Informes"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Reports are downloaded as PDF when needed: monthly report, by paddock, by farm, by herd, movements, rations, field work, breeding and rainfall.",
+            "es": "Los informes se bajan en PDF cuando se necesitan: informe mensual, por lote, por campo, por rodeo, de movimientos, de raciones, de labores, de cría y de lluvia."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What it does not do",
+        "es": "Lo que no hace"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "It does not send scheduled notices or reports: the assistant replies, it does not start conversations.",
+              "es": "No envía avisos ni informes programados: el asistente responde, no inicia conversaciones."
+            },
+            {
+              "en": "It does not store prices or amounts. Purchases and sales carry quantity, counterparty and weight.",
+              "es": "No guarda precios ni importes. Las compras y ventas llevan cantidad, contraparte y peso."
+            },
+            {
+              "en": "It does not read data from photos or PDF files.",
+              "es": "No carga datos desde fotos ni desde archivos PDF."
+            },
+            {
+              "en": "Livestock data is not entered or corrected from the panel.",
+              "es": "La hacienda no se carga ni se corrige desde el panel."
+            },
+            {
+              "en": "The panel does not export to Excel.",
+              "es": "El panel no exporta a Excel."
+            },
+            {
+              "en": "Health treatments are recorded as free text, not as a health plan.",
+              "es": "La sanidad se registra como texto libre, no como un plan sanitario."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Getting started",
+        "es": "Cómo empezar"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Today it is offered installed on the Clawdito platform. Self-hosted installation is not published.",
+            "es": "Hoy se ofrece instalado en la plataforma de Clawdito. La instalación por cuenta propia no está publicada."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "A WhatsApp number for the operation.",
+              "es": "Un número de WhatsApp para el establecimiento."
+            },
+            {
+              "en": "The list of farms, paddocks and categories, and the opening stock. It can be loaded from an Excel sheet.",
+              "es": "La lista de campos, lotes y categorías, y el stock inicial. Se puede cargar con una planilla de Excel."
+            },
+            {
+              "en": "Optional: the farm map in KMZ or KML.",
+              "es": "Opcional: el mapa del campo en KMZ o KML."
+            },
+            {
+              "en": "Panel users receive an email invitation with the manual attached.",
+              "es": "Los usuarios del panel reciben una invitación por correo con el manual adjunto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Connecting WhatsApp",
+        "es": "Conectar WhatsApp"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are two ways to connect your business WhatsApp.",
+            "es": "Hay dos caminos para conectar el WhatsApp de tu negocio."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "With us, no paperwork. You connect your number through Clawdito: sign in with Facebook, pick the number and it is up and running. The channel to request it is not open yet: it will be published on this page.",
+              "es": "Con nosotros, sin trámites. Conectás tu número a través de Clawdito: iniciás sesión con Facebook, elegís el número y queda funcionando. Todavía no abrimos el canal para pedirlo: lo vamos a publicar en esta página."
+            },
+            {
+              "en": "On your own. If you prefer to use your own Meta app, follow the official WhatsApp Cloud API guide: https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+              "es": "Por tu cuenta. Si preferís usar tu propia app de Meta, seguí la guía oficial de WhatsApp Cloud API: https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Support and community",
+        "es": "Soporte y comunidad"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clawdito is a project of industry-specific agents. Whoever builds an agent maintains it; whoever implements it installs and configures it for specific businesses; the business uses it. The community rules are at https://github.com/clawdito-ai",
+            "es": "Clawdito es un proyecto de agentes por rubro. Quien construye un agente lo mantiene; quien lo implementa lo instala y lo configura para negocios concretos; el negocio lo usa. Las reglas de la comunidad están en https://github.com/clawdito-ai"
+          }
+        }
+      ]
+    }
+  ]
+}

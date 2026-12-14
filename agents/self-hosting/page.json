@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "slug": "self-hosting",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "Running your own environment",
+        "es": "Levantar tu propio entorno"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "This section will explain how to install a Clawdito agent on your own server. There is no published, tested installation yet, so for now it describes what you will need.",
+            "es": "Esta sección va a explicar cómo instalar un agente de Clawdito en tu propio servidor. Todavía no hay una instalación publicada y probada, así que por ahora describe qué vas a necesitar."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "A server with Docker and a public HTTPS address.",
+              "es": "Un servidor con Docker y una dirección pública con HTTPS."
+            },
+            {
+              "en": "A PostgreSQL database.",
+              "es": "Una base de datos PostgreSQL."
+            },
+            {
+              "en": "A key from a language model provider.",
+              "es": "Una clave de un proveedor de modelos de lenguaje."
+            },
+            {
+              "en": "The channel it will serve on: a Telegram bot, a WhatsApp number, or both.",
+              "es": "El canal por donde va a atender: un bot de Telegram, un número de WhatsApp, o ambos."
+            },
+            {
+              "en": "Depending on the agent: a Google service account for the calendar.",
+              "es": "Según el agente: una cuenta de servicio de Google para el calendario."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The agents are built on OpenClaw, an open-source project under the MIT licence.",
+            "es": "Los agentes están construidos sobre OpenClaw, un proyecto de código abierto con licencia MIT."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Connecting WhatsApp",
+        "es": "Conectar WhatsApp"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are two ways to connect your business WhatsApp.",
+            "es": "Hay dos caminos para conectar el WhatsApp de tu negocio."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "With us, no paperwork. You connect your number through Clawdito: sign in with Facebook, pick the number and it is up and running. The channel to request it is not open yet: it will be published on this page.",
+              "es": "Con nosotros, sin trámites. Conectás tu número a través de Clawdito: iniciás sesión con Facebook, elegís el número y queda funcionando. Todavía no abrimos el canal para pedirlo: lo vamos a publicar en esta página."
+            },
+            {
+              "en": "On your own. If you prefer to use your own Meta app, follow the official WhatsApp Cloud API guide: https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+              "es": "Por tu cuenta. Si preferís usar tu propia app de Meta, seguí la guía oficial de WhatsApp Cloud API: https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

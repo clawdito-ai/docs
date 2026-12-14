@@ -1,0 +1,627 @@
+{
+  "schema": 1,
+  "slug": "clara",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "In a nutshell",
+        "es": "En pocas palabras"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clara is the virtual receptionist of a dental practice. It answers the practice's WhatsApp at any time: it books, changes, cancels and reminds appointments, and makes use of slots that open up. When something is not hers to answer, she hands it to the dentist.",
+            "es": "Clara es la secretaria virtual de un consultorio odontológico. Atiende el WhatsApp del consultorio a cualquier hora: da turnos, los cambia, los cancela, los recuerda y aprovecha los horarios que se liberan. Cuando algo no le corresponde, se lo pasa a la profesional."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It works alongside Clawdito, a second assistant that supports the dentist on Telegram, and a web panel where you see the calendar, read the conversations and adjust the behaviour.",
+            "es": "Trabaja junto a Clawdito, un segundo asistente que acompaña a la profesional por Telegram, y a un panel web donde se ve la agenda, se leen las conversaciones y se ajusta el comportamiento."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/como-funciona.webp",
+          "alt": {
+            "en": "Diagram: the patient writes on WhatsApp, Clara books, the calendar stays up to date and Clawdito notifies the dentist on Telegram.",
+            "es": "Esquema: el paciente escribe por WhatsApp, Clara agenda, la agenda queda al día y Clawdito avisa a la profesional por Telegram."
+          },
+          "caption": {
+            "en": "Illustration.",
+            "es": "Ilustración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It currently runs in production at one dental practice in Argentina.",
+            "es": "Hoy funciona en producción en un consultorio de Argentina."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Images that contain text are in Spanish.",
+            "es": "Las imágenes con texto están en español."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Which business it helps",
+        "es": "A qué negocio ayuda"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It is designed for a practice with one appointment calendar and one person, or nobody, at reception. It is the practice where the phone rings while the dentist is with a patient, evening messages get answered the next day and a last-minute cancellation leaves an empty slot.",
+            "es": "Está pensado para un consultorio con una agenda de turnos y una persona, o ninguna, en recepción. Es el consultorio donde el teléfono suena mientras la profesional atiende, los mensajes de la noche se contestan al día siguiente y un turno cancelado a último momento queda vacío."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Patients write when they can, not when the practice is open.",
+              "es": "Los pacientes escriben cuando pueden, no cuando el consultorio está abierto."
+            },
+            {
+              "en": "Confirming the next day's appointments takes someone's time, every day.",
+              "es": "Confirmar los turnos del día siguiente lleva tiempo de alguien, todos los días."
+            },
+            {
+              "en": "An appointment cancelled late is almost never filled again.",
+              "es": "Un turno que se cancela tarde casi nunca se vuelve a ocupar."
+            },
+            {
+              "en": "The dentist ends up answering messages between patients.",
+              "es": "La profesional termina respondiendo mensajes entre paciente y paciente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Measured benefits",
+        "es": "Beneficios medidos"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "These figures come from a real installation, measured over 60 days. They are from a single practice: use them to get a sense of scale, not as a promise.",
+            "es": "Estos números salen de una instalación real, medidos durante 60 días. Son de un solo consultorio: sirven para dimensionar, no como promesa."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/beneficios.webp",
+          "alt": {
+            "en": "Four figures: 27% of messages arrive outside office hours, 14-second response, 85% of reminders get a reply, 61% of conversations with no human intervention.",
+            "es": "Cuatro datos: 27 % de los mensajes llega fuera de horario, 14 segundos de respuesta, 85 % de los recordatorios se contesta, 61 % de las conversaciones sin intervención."
+          },
+          "caption": {
+            "en": "Aggregate data from one real practice.",
+            "es": "Datos agregados de un consultorio real."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "It answers when the practice is closed: 27% of patient messages arrived outside Monday to Friday, 9 to 18, and 7% at weekends.",
+              "es": "Atiende cuando el consultorio está cerrado: el 27 % de los mensajes de pacientes llegó fuera del horario de lunes a viernes de 9 a 18, y el 7 % en fin de semana."
+            },
+            {
+              "en": "It books out of hours: of 55 new appointments, 15 were booked outside those hours.",
+              "es": "Agenda fuera de horario: de 55 turnos nuevos, 15 se cerraron fuera de ese horario."
+            },
+            {
+              "en": "It answers in seconds: the median was 14 seconds.",
+              "es": "Responde en segundos: la mediana fue de 14 segundos."
+            },
+            {
+              "en": "Reminders get answered: 85% got a reply, with a median of 19 minutes.",
+              "es": "Los recordatorios se contestan: el 85 % tuvo respuesta, con una mediana de 19 minutos."
+            },
+            {
+              "en": "It frees up time: 61% of conversations were resolved with no person stepping in.",
+              "es": "Libera tiempo: el 61 % de las conversaciones se resolvió sin que interviniera una persona."
+            },
+            {
+              "en": "Short exchanges: the typical conversation had 4 messages and lasted 12 minutes.",
+              "es": "Trámites cortos: la conversación típica tuvo 4 mensajes y duró 12 minutos."
+            },
+            {
+              "en": "It knows when to hand over: in 26 conversations it passed the question to the dentist instead of answering something that was not hers to answer.",
+              "es": "Sabe cuándo pasar la posta: en 26 conversaciones derivó la pregunta a la profesional en lugar de responder algo que no le corresponde."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What a conversation looks like",
+        "es": "Cómo es una conversación"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The patient writes however they like. Clara asks for the missing details, offers the first available times and records the appointment.",
+            "es": "El paciente escribe como le sale. Clara pide los datos que faltan, ofrece los primeros horarios disponibles y registra el turno."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-primera-vez.webp",
+          "alt": {
+            "en": "WhatsApp conversation: on a Sunday night a new patient asks for an appointment, Clara asks for her details, offers two times, records the appointment and sends the location.",
+            "es": "Conversación de WhatsApp: un domingo a la noche una paciente nueva pide una consulta, Clara le pide sus datos, le ofrece dos horarios, registra el turno y le envía la ubicación."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The day before each appointment a reminder goes out. The patient confirms, asks to change it or cancels by replying to that same message.",
+            "es": "El día anterior a cada turno sale un recordatorio. El paciente confirma, pide cambiarlo o lo cancela respondiendo ese mismo mensaje."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-recordatorio.webp",
+          "alt": {
+            "en": "WhatsApp conversation: the reminder for tomorrow's appointment arrives, the patient confirms and Clara records it.",
+            "es": "Conversación de WhatsApp: llega el recordatorio del turno de mañana, la paciente responde que confirma y Clara lo registra."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Rescheduling and cancelling, by voice message too.",
+              "es": "Reprogramar y cancelar, también por audio."
+            },
+            {
+              "en": "Offering a released slot to other patients.",
+              "es": "Ofrecer a otros pacientes un horario que se liberó."
+            },
+            {
+              "en": "Handing over to the dentist what is not hers to answer.",
+              "es": "Derivar a la profesional lo que no le corresponde responder."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are more step-by-step examples on the “Clara: examples” page.",
+            "es": "Hay más ejemplos, paso a paso, en la página «Clara: ejemplos»."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "A day with Clara",
+        "es": "Un día con Clara"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "These tasks run on their own every day, at fixed times.",
+            "es": "Estas tareas corren solas todos los días, a horarios fijos."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/un-dia.webp",
+          "alt": {
+            "en": "Timeline: service all day, released-slot offers from 9 to 19, follow-ups at 10, reminder at 12, second notice at 18, release of unconfirmed appointments and tomorrow's agenda at 20.",
+            "es": "Línea de tiempo: atención todo el día, ofertas de horarios liberados de 9 a 19, seguimientos a las 10, recordatorio a las 12, segundo aviso a las 18, liberación de turnos sin confirmar y agenda de mañana a las 20."
+          },
+          "caption": {
+            "en": "Illustration.",
+            "es": "Ilustración."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Clawdito: the dentist's assistant",
+        "es": "Clawdito: el asistente de la profesional"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clawdito lives in the practice's Telegram group. Notices arrive there and from there the dentist gives instructions, writing as she would to a receptionist.",
+            "es": "Clawdito vive en un grupo de Telegram del consultorio. Ahí llegan los avisos y desde ahí la profesional da instrucciones, escribiendo como le hablaría a una secretaria."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/tg-agenda-manana.webp",
+          "alt": {
+            "en": "Telegram message with tomorrow's agenda: four appointments with time, patient and reason, and a notice about one unconfirmed appointment.",
+            "es": "Mensaje de Telegram con la agenda de mañana: cuatro turnos con horario, paciente y motivo, y un aviso de un turno sin confirmar."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "See a day's free times and book an appointment.",
+              "es": "Ver los horarios libres de un día y agendar un turno."
+            },
+            {
+              "en": "Give or offer an extra appointment, and flag an appointment as urgent.",
+              "es": "Dar u ofrecer un sobreturno, y marcar un turno como urgencia."
+            },
+            {
+              "en": "Answer the questions Clara hands over.",
+              "es": "Responder las consultas que Clara deriva."
+            },
+            {
+              "en": "Ask for a patient's appointment history.",
+              "es": "Pedir el historial de turnos de un paciente."
+            },
+            {
+              "en": "Schedule messages to patients, one-off or repeating, and payment reminders.",
+              "es": "Programar mensajes a pacientes, únicos o repetidos, y recordatorios de pago."
+            },
+            {
+              "en": "Change Clara's prices, hours, insurance plans, policies and fixed answers.",
+              "es": "Cambiar precios, horarios, coberturas, políticas y respuestas fijas de Clara."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are more step-by-step examples on the “Clara: examples” page.",
+            "es": "Hay más ejemplos, paso a paso, en la página «Clara: ejemplos»."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The panel",
+        "es": "El panel"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The panel is a web application for the practice. You sign in with email and password, from a computer or a phone.",
+            "es": "El panel es una aplicación web para el consultorio. Se entra con email y contraseña, desde la computadora o el celular."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-calendario-semana-v1.webp",
+          "alt": {
+            "en": "Panel screen: weekly calendar view, with the menu Channels, Agent, Model, Status, Payments, Chats, Calendar and Docs.",
+            "es": "Pantalla del panel: calendario en vista semanal, con el menú Canales, Agente, Modelo, Estado, Pagos, Chats, Calendario y Docs."
+          },
+          "caption": {
+            "en": "Real panel screen, with no appointments loaded.",
+            "es": "Pantalla real del panel, sin turnos cargados."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Calendar: day, week and month views; today's and tomorrow's appointments; waiting list; manual booking and editing; blocking times or whole days; patient records.",
+              "es": "Calendario: vistas por día, semana y mes; turnos de hoy y de mañana; lista de espera; alta y edición manual de turnos; bloqueo de horarios o de días completos; fichas de pacientes."
+            },
+            {
+              "en": "Chats: all WhatsApp conversations with search; take over and hand back; reply with text, image, video or PDF; book an appointment from the chat.",
+              "es": "Chats: todas las conversaciones de WhatsApp con buscador; tomar el control y devolverlo; responder con texto, imagen, video o PDF; agendar un turno desde el chat."
+            },
+            {
+              "en": "Agent: all of Clara's and Clawdito's settings.",
+              "es": "Agente: toda la configuración de Clara y de Clawdito."
+            },
+            {
+              "en": "Channels: WhatsApp and Telegram connections.",
+              "es": "Canales: conexión de WhatsApp y de Telegram."
+            },
+            {
+              "en": "Model: language model provider and key.",
+              "es": "Modelo: proveedor y clave del modelo de lenguaje."
+            },
+            {
+              "en": "Status: whether the system and each channel are working.",
+              "es": "Estado: si el sistema y cada canal están funcionando."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There is an administrator role, which can make changes, and a read-only role, which sees the calendar and the chats.",
+            "es": "Hay un rol de administrador, que puede modificar, y un rol de solo lectura, que ve el calendario y los chats."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What you can configure",
+        "es": "Qué podés configurar"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Everything is edited in the panel, with no code changes. What you enter becomes Clara's instructions.",
+            "es": "Todo se edita en el panel, sin tocar código. Lo que cargás se convierte en las instrucciones de Clara."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-agente-personalidad-v1.webp",
+          "alt": {
+            "en": "Panel screen: Personality section, with agent name, role, tone, dialect and emoji use.",
+            "es": "Pantalla del panel: sección Personalidad, con nombre del agente, rol, tono, dialecto y uso de emojis."
+          },
+          "caption": {
+            "en": "Real panel screen.",
+            "es": "Pantalla real del panel."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Business: name, professional, address and map location.",
+              "es": "Negocio: nombre, profesional, dirección y ubicación en el mapa."
+            },
+            {
+              "en": "Personality: agent name, role, tone, dialect, emojis, banned words and topics to avoid.",
+              "es": "Personalidad: nombre del agente, rol, tono, dialecto, emojis, palabras prohibidas y temas que no debe tocar."
+            },
+            {
+              "en": "Hours: working days, opening time and last appointment for each day, and default duration.",
+              "es": "Horarios: días de atención, apertura y último turno de cada día, y duración por defecto."
+            },
+            {
+              "en": "Scheduling rules: per group of treatments, how far ahead they are booked and how many per day.",
+              "es": "Reglas de agendamiento: por grupo de tratamientos, con cuánta anticipación se dan y cuántos por día."
+            },
+            {
+              "en": "Services and prices: duration, price per payment method, whether a prior assessment is needed and whether it has automatic follow-up.",
+              "es": "Servicios y precios: duración, precio por medio de pago, si requiere evaluación previa y si lleva seguimiento automático."
+            },
+            {
+              "en": "Insurance plans and payment methods, including bank transfer accounts.",
+              "es": "Obras sociales y medios de pago, incluidas las cuentas para transferencia."
+            },
+            {
+              "en": "Practice policies and fixed answers for frequent questions.",
+              "es": "Políticas del consultorio y respuestas fijas para preguntas frecuentes."
+            },
+            {
+              "en": "Hand-over: which group receives the questions.",
+              "es": "Derivación: a qué grupo llegan las consultas."
+            },
+            {
+              "en": "WhatsApp templates: the automatic messages and their approval status.",
+              "es": "Plantillas de WhatsApp: los mensajes automáticos y su estado de aprobación."
+            },
+            {
+              "en": "Change history, with the option to go back to an earlier version.",
+              "es": "Historial de cambios, con opción de volver a una versión anterior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What it does not do",
+        "es": "Lo que no hace"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "It handles one calendar and one professional per practice. There are no multiple calendars or locations.",
+              "es": "Maneja una agenda y una profesional por consultorio. No hay varias agendas ni varias sedes."
+            },
+            {
+              "en": "It is built for Argentina: phone numbers, time zone and language are Argentine.",
+              "es": "Está pensado para Argentina: teléfonos, zona horaria y lenguaje son argentinos."
+            },
+            {
+              "en": "It does not diagnose, prescribe or recommend treatments. It is not an emergency service.",
+              "es": "No diagnostica, no receta y no aconseja tratamientos. No es un servicio de urgencias."
+            },
+            {
+              "en": "It does not take or validate payments: it shares payment methods and reports when a receipt arrives.",
+              "es": "No cobra ni valida pagos: informa los medios de pago y avisa cuando llega un comprobante."
+            },
+            {
+              "en": "It serves patients over WhatsApp only.",
+              "es": "Atiende pacientes solo por WhatsApp."
+            },
+            {
+              "en": "The times of the reminder (12:00), the second notice (18:00) and the automatic cancellation (20:00) are fixed.",
+              "es": "Los horarios del recordatorio (12:00), del segundo aviso (18:00) y de la cancelación automática (20:00) son fijos."
+            },
+            {
+              "en": "The calendar lives in the system. Google Calendar receives a copy: anything entered there by hand does not reach the calendar.",
+              "es": "La agenda vive en el sistema. Google Calendar recibe una copia: lo que se cargue a mano ahí no entra a la agenda."
+            },
+            {
+              "en": "Once 24 hours have passed since the patient's last message, WhatsApp only allows approved messages.",
+              "es": "Pasadas 24 horas desde el último mensaje del paciente, WhatsApp solo permite escribirle con mensajes aprobados."
+            },
+            {
+              "en": "A conversation taken over by a person returns to Clara on its own after one hour.",
+              "es": "Una conversación tomada por una persona vuelve sola a Clara después de una hora."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Getting started",
+        "es": "Cómo empezar"
+      },
+      "blocks": [
+        {
+          "type": "image",
+          "src": "images/tres-caminos.webp",
+          "alt": {
+            "en": "Three options: on our platform, with an implementer, or on your own, the last one in preparation.",
+            "es": "Tres opciones: en nuestra plataforma, con un implementador, o por tu cuenta, esta última en preparación."
+          },
+          "caption": {
+            "en": "Illustration.",
+            "es": "Ilustración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Today Clara is offered installed on the Clawdito platform. Self-hosted installation is not published yet.",
+            "es": "Hoy Clara se ofrece instalada en la plataforma de Clawdito. La instalación por cuenta propia todavía no está publicada."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "To get it running at a practice you need:",
+            "es": "Para ponerla en marcha en un consultorio hace falta:"
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "A WhatsApp number for the practice.",
+              "es": "Un número de WhatsApp para el consultorio."
+            },
+            {
+              "en": "A Telegram group for the dentist.",
+              "es": "Un grupo de Telegram para la profesional."
+            },
+            {
+              "en": "The practice's details: hours, services, insurance plans, payment methods and frequent questions.",
+              "es": "Los datos del consultorio: horarios, servicios, coberturas, medios de pago y preguntas frecuentes."
+            },
+            {
+              "en": "Optional: a Google calendar to see a copy of the agenda.",
+              "es": "Opcional: un calendario de Google donde ver una copia de la agenda."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Connecting WhatsApp",
+        "es": "Conectar WhatsApp"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are two ways to connect your business WhatsApp.",
+            "es": "Hay dos caminos para conectar el WhatsApp de tu negocio."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "With us, no paperwork. You connect your number through Clawdito: sign in with Facebook, pick the number and it is up and running. The channel to request it is not open yet: it will be published on this page.",
+              "es": "Con nosotros, sin trámites. Conectás tu número a través de Clawdito: iniciás sesión con Facebook, elegís el número y queda funcionando. Todavía no abrimos el canal para pedirlo: lo vamos a publicar en esta página."
+            },
+            {
+              "en": "On your own. If you prefer to use your own Meta app, follow the official WhatsApp Cloud API guide: https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+              "es": "Por tu cuenta. Si preferís usar tu propia app de Meta, seguí la guía oficial de WhatsApp Cloud API: https://developers.facebook.com/docs/whatsapp/cloud-api/get-started"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "If something is not working",
+        "es": "Si algo no anda"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Reminders are not going out: check in the panel, under WhatsApp templates, that they are approved.",
+              "es": "Los recordatorios no salen: revisá en el panel, en Plantillas de WhatsApp, que estén aprobadas."
+            },
+            {
+              "en": "Clara is not answering in a chat: check whether someone took over that conversation from the panel. It is handed back from the same chat, or returns on its own after an hour.",
+              "es": "Clara no responde en un chat: fijate si alguien tomó esa conversación desde el panel. Se devuelve desde el mismo chat, o vuelve sola a la hora."
+            },
+            {
+              "en": "Clara offers the wrong times: review the days, hours and blocks entered.",
+              "es": "Clara ofrece horarios que no corresponden: revisá los días, los horarios y los bloqueos cargados."
+            },
+            {
+              "en": "An appointment entered in Google Calendar does not show up: appointments are entered in the panel or over WhatsApp.",
+              "es": "Un turno cargado en Google Calendar no aparece: los turnos se cargan en el panel o por WhatsApp."
+            },
+            {
+              "en": "The panel shows a disconnected channel: open Status and Channels to see which one and reconnect it.",
+              "es": "El panel muestra un canal desconectado: entrá a Estado y a Canales para ver cuál y volver a conectarlo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Support and community",
+        "es": "Soporte y comunidad"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clawdito is a project of industry-specific agents. Whoever builds an agent maintains it; whoever implements it installs and configures it for specific businesses; the business uses it. The community rules are at https://github.com/clawdito-ai",
+            "es": "Clawdito es un proyecto de agentes por rubro. Quien construye un agente lo mantiene; quien lo implementa lo instala y lo configura para negocios concretos; el negocio lo usa. Las reglas de la comunidad están en https://github.com/clawdito-ai"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "slug": "platform",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "Our infrastructure, with a base agent installed",
+        "es": "Nuestra infraestructura, con un agente base instalado"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "If you would rather not deal with servers, we give you a running environment with a base agent installed. You, or your implementer, configure it for the business from the panel.",
+            "es": "Si no querés ocuparte de servidores, te damos un entorno funcionando con un agente base instalado. Vos, o tu implementador, lo configuran para el negocio desde el panel."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "A dedicated environment for each business, with its own web address.",
+              "es": "Un entorno propio para cada negocio, con su dirección web."
+            },
+            {
+              "en": "The agent installed and the panel ready to configure.",
+              "es": "El agente instalado y el panel listo para configurar."
+            },
+            {
+              "en": "The WhatsApp connection through Clawdito, with no paperwork.",
+              "es": "La conexión de WhatsApp a través de Clawdito, sin trámites."
+            },
+            {
+              "en": "Agent updates handled by us.",
+              "es": "Actualizaciones del agente a cargo nuestro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Sign-up is not open yet. When it is, terms and pricing will be published on this page.",
+            "es": "La contratación todavía no está abierta. Cuando lo esté, las condiciones y el precio se van a publicar en esta página."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Who it is for",
+        "es": "Para quién es"
+      },
+      "blocks": [
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Businesses that want to use an agent without installing anything.",
+              "es": "Negocios que quieren usar un agente sin instalar nada."
+            },
+            {
+              "en": "Implementers who configure agents for their clients and prefer not to run servers.",
+              "es": "Implementadores que configuran agentes para sus clientes y prefieren no operar servidores."
+            },
+            {
+              "en": "Builders who want to try their agent with real users.",
+              "es": "Constructores que quieren probar su agente con usuarios reales."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

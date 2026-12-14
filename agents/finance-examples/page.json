@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "slug": "finance-examples",
+  "version": "2026-12-14",
+  "repo": null,
+  "sections": [
+    {
+      "title": {
+        "en": "How to read these examples",
+        "es": "Cómo leer estos ejemplos"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "This page shows more Telegram conversations and walks through the panel screen by screen.",
+            "es": "Esta página muestra más conversaciones por Telegram y recorre el panel pantalla por pantalla."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Each example starts with the situation and continues with the full conversation.",
+              "es": "Cada ejemplo arranca con la situación y sigue con la conversación completa."
+            },
+            {
+              "en": "Names, dates and numbers are made up.",
+              "es": "Los nombres, las fechas y los números son inventados."
+            },
+            {
+              "en": "Images that contain text are in Spanish.",
+              "es": "Las imágenes con texto están en español."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Salaries and loans",
+        "es": "Sueldos y préstamos"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Besides expenses, you can record income and loans.",
+            "es": "Además de gastos, se anotan ingresos y préstamos."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/chat-sueldo-prestamo.webp",
+          "alt": {
+            "en": "Telegram conversation: one person records their salary and the other a loan to a relative.",
+            "es": "Conversación de Telegram: una persona registra su sueldo y la otra un préstamo a un familiar."
+          },
+          "caption": {
+            "en": "Example with fictional data.",
+            "es": "Ejemplo con datos ficticios."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The panel, screen by screen",
+        "es": "El panel, pantalla por pantalla"
+      },
+      "blocks": [
+        {
+          "type": "image",
+          "src": "images/panel-movimientos.webp",
+          "alt": {
+            "en": "Movements screen: list of the month's entries, grouped by day, with filters by person and destination.",
+            "es": "Pantalla Movimientos: lista de lo anotado en el mes, agrupado por día, con filtros por persona y por destino."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-anotar-gasto.webp",
+          "alt": {
+            "en": "Record dialog: destination, amount, currency, description, category, date and who paid.",
+            "es": "Diálogo Anotar: destino, monto, moneda, descripción, categoría, fecha y quién lo pagó."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-ahorro.webp",
+          "alt": {
+            "en": "Savings screen: personal savings and joint savings, accumulated and month by month.",
+            "es": "Pantalla Ahorro: ahorro personal y ahorro de los dos, acumulado y mes a mes."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-patrimonio.webp",
+          "alt": {
+            "en": "Net worth screen: what they have and what they owe, with accounts, investments and evolution.",
+            "es": "Pantalla Patrimonio: lo que tienen y lo que deben, con cuentas, inversiones y evolución."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-estadisticas.webp",
+          "alt": {
+            "en": "Statistics screen: savings rate, weight of rent, total spending and how each month's income was split.",
+            "es": "Pantalla Estadísticas: tasa de ahorro, peso del alquiler, gasto total y reparto del ingreso de cada mes."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-ingresos.webp",
+          "alt": {
+            "en": "Income screen: what each person earned and how it is split, with the option to close the month.",
+            "es": "Pantalla Ingresos: lo que cobró cada uno y cómo se reparte, con la opción de cerrar el mes."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-objetivos.webp",
+          "alt": {
+            "en": "Targets screen: the maximum percentages for shared expenses and personal spending; the rest is the savings target.",
+            "es": "Pantalla Objetivos: los porcentajes máximos para gastos comunes y gustos; el resto es el objetivo de ahorro."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        }
+      ]
+    }
+  ]
+}
