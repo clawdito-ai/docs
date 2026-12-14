@@ -216,6 +216,109 @@
           }
         }
       ]
+    },
+    {
+      "title": {
+        "en": "The panel, screen by screen",
+        "es": "El panel, pantalla por pantalla"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Livestock: how many head there are, how stock has changed and where each category is. The monthly report is downloaded from here.",
+            "es": "Hacienda: cuántas cabezas hay, cómo cambió el stock y dónde está cada categoría. Desde acá se baja el informe mensual."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-stock.webp",
+          "alt": {
+            "en": "Livestock screen: total head count, stock evolution, breakdown by category and where each category is.",
+            "es": "Pantalla Hacienda: total de cabezas, evolución del stock, composición por categoría y ubicación de cada categoría."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Herds: each herd with its head count, which paddock it is in and for how many days.",
+            "es": "Rodeos: cada rodeo con sus cabezas, en qué potrero está y hace cuántos días."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-rodeos.webp",
+          "alt": {
+            "en": "Herds screen: three herds with their breakdown, current paddock and days spent there.",
+            "es": "Pantalla Rodeos: tres rodeos con su composición, el potrero actual y los días que llevan ahí."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Movements: the full ledger, with filters, and a table running from opening to closing stock for the period.",
+            "es": "Movimientos: el libro completo, con filtros, y un cuadro que va del stock inicial al final del período."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-movimientos.webp",
+          "alt": {
+            "en": "Movements screen: filters, a table of opening stock, entries, exits and closing stock by category, and the list of movements.",
+            "es": "Pantalla Movimientos: filtros, cuadro de stock inicial, ingresos, egresos y stock final por categoría, y la lista de movimientos."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Grazing: which herd occupied each paddock and when, and how heavily each was grazed.",
+            "es": "Pastoreo: qué rodeo ocupó cada lote y cuándo, y cuánto se cargó cada uno."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-pastoreo.webp",
+          "alt": {
+            "en": "Grazing screen: occupation timeline per paddock and rations per hectare.",
+            "es": "Pantalla Pastoreo: línea de tiempo de ocupación por lote y raciones por hectárea."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Rainfall: the year's rainfall against the historical average.",
+            "es": "Lluvia: lo llovido en el año contra el promedio histórico."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-lluvia.webp",
+          "alt": {
+            "en": "Rainfall screen: yearly total, monthly bars, cumulative curve and monthly table.",
+            "es": "Pantalla Lluvia: total del año, barras por mes, acumulado y tabla mensual."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        }
+      ]
     }
   ]
 }

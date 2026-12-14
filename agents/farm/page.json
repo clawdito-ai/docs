@@ -277,6 +277,30 @@
           }
         },
         {
+          "type": "image",
+          "src": "images/panel-mapa.webp",
+          "alt": {
+            "en": "Map screen: the farm's paddocks coloured by days of rest, with livestock marked where it is, the total head count and the list of herds.",
+            "es": "Pantalla Mapa: los potreros del campo coloreados por días de descanso, con la hacienda marcada donde está, el total de cabezas y la lista de rodeos."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-stock-movil.webp",
+          "alt": {
+            "en": "The Livestock screen on a phone: total head count and stock evolution.",
+            "es": "La pantalla Hacienda en el celular: total de cabezas y evolución del stock."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
           "type": "steps",
           "items": [
             {
@@ -310,6 +334,13 @@
           "text": {
             "en": "There are two kinds of user: viewer and manager. The manager also administers users.",
             "es": "Hay dos tipos de usuario: de consulta y gestor. El gestor, además, administra los usuarios."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "There are more step-by-step examples on the “Livestock: examples” page.",
+            "es": "Hay más ejemplos, paso a paso, en la página «Hacienda: ejemplos»."
           }
         }
       ]
