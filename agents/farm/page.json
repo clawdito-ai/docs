@@ -19,7 +19,10 @@
         },
         {
           "type": "image",
-          "src": "images/como-funciona.webp",
+          "src": {
+            "en": "images/como-funciona-en.webp",
+            "es": "images/como-funciona.webp"
+          },
           "alt": {
             "en": "Diagram: the manager says what happened, the assistant records it and checks the stock, there is a single record and the owner views it in the panel.",
             "es": "Esquema: el encargado cuenta lo que pasó, el asistente lo anota y controla el stock, queda un solo registro y el dueño lo consulta en el panel."
@@ -92,7 +95,10 @@
         },
         {
           "type": "image",
-          "src": "images/beneficios.webp",
+          "src": {
+            "en": "images/beneficios-en.webp",
+            "es": "images/beneficios.webp"
+          },
           "alt": {
             "en": "Four figures: 56% of messages outside office hours, 74 error warnings before recording, one in ten messages by voice and 659 movements entered by chat.",
             "es": "Cuatro datos: 56 % de los mensajes fuera del horario de oficina, 74 avisos de errores antes de anotar, uno de cada diez mensajes por audio y 659 movimientos cargados por chat."
@@ -137,7 +143,10 @@
       "blocks": [
         {
           "type": "image",
-          "src": "images/que-registra.webp",
+          "src": {
+            "en": "images/que-registra-en.webp",
+            "es": "images/que-registra.webp"
+          },
           "alt": {
             "en": "Four groups: livestock movements, checks, field and breeding.",
             "es": "Cuatro grupos: movimientos de hacienda, controles, campo y cría."
@@ -208,13 +217,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-movimiento-simple.webp",
+          "src": {
+            "en": "images/chat-movimiento-simple-en.webp",
+            "es": "images/chat-movimiento-simple.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager says he moved bulls from one paddock to another and that a cow died; the assistant records both and says how each paddock ended up.",
             "es": "Conversación de WhatsApp: el encargado avisa que pasó toros de un lote a otro y que murió una vaca; el asistente anota ambos y dice cómo quedó cada lote."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -227,13 +239,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-stock-no-cierra.webp",
+          "src": {
+            "en": "images/chat-stock-no-cierra-en.webp",
+            "es": "images/chat-stock-no-cierra.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager asks for a category change in an empty paddock, the assistant says there is no stock and the manager corrects the paddock.",
             "es": "Conversación de WhatsApp: el encargado pide un cambio de categoría en un lote vacío, el asistente avisa que no hay stock y el encargado corrige el lote."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -284,7 +299,7 @@
             "es": "Pantalla Mapa: los potreros del campo coloreados por días de descanso, con la hacienda marcada donde está, el total de cabezas y la lista de rodeos."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -296,7 +311,7 @@
             "es": "La pantalla Hacienda en el celular: total de cabezas y evolución del stock."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },

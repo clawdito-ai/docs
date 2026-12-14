@@ -51,13 +51,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-movimiento-simple.webp",
+          "src": {
+            "en": "images/chat-movimiento-simple-en.webp",
+            "es": "images/chat-movimiento-simple.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager says he moved bulls from one paddock to another and that a cow died; the assistant records both and says how each paddock ended up.",
             "es": "Conversación de WhatsApp: el encargado avisa que pasó toros de un lote a otro y que murió una vaca; el asistente anota ambos y dice cómo quedó cada lote."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -70,25 +73,31 @@
         },
         {
           "type": "image",
-          "src": "images/chat-compra.webp",
+          "src": {
+            "en": "images/chat-compra-en.webp",
+            "es": "images/chat-compra.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager records a purchase, the assistant asks for the supplier and then which herd the animals belong to.",
             "es": "Conversación de WhatsApp: el encargado carga una compra, el asistente pregunta el proveedor y después a qué rodeo pertenecen los animales."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
         {
           "type": "image",
-          "src": "images/chat-venta.webp",
+          "src": {
+            "en": "images/chat-venta-en.webp",
+            "es": "images/chat-venta.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager records a sale with two categories and then asks for a count adjustment.",
             "es": "Conversación de WhatsApp: el encargado carga una venta con dos categorías y después pide un ajuste de conteo."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -101,25 +110,31 @@
         },
         {
           "type": "image",
-          "src": "images/chat-audio.webp",
+          "src": {
+            "en": "images/chat-audio-en.webp",
+            "es": "images/chat-audio.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager asks by voice to move a herd, the assistant warns that two herds would be merged, the manager corrects the paddock and the movement is recorded.",
             "es": "Conversación de WhatsApp: el encargado pide por audio mover un rodeo, el asistente advierte que se juntarían dos rodeos, el encargado corrige el lote y el movimiento se anota."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
         {
           "type": "image",
-          "src": "images/chat-lluvia.webp",
+          "src": {
+            "en": "images/chat-lluvia-en.webp",
+            "es": "images/chat-lluvia.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: early in the morning the manager dictates last night's rainfall and a strip change; the assistant records both.",
             "es": "Conversación de WhatsApp: a la mañana temprano el encargado dicta la lluvia de la noche y un cambio de lonja; el asistente anota ambos."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         }
@@ -140,13 +155,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-stock-no-cierra.webp",
+          "src": {
+            "en": "images/chat-stock-no-cierra-en.webp",
+            "es": "images/chat-stock-no-cierra.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager asks for a category change in an empty paddock, the assistant says there is no stock and the manager corrects the paddock.",
             "es": "Conversación de WhatsApp: el encargado pide un cambio de categoría en un lote vacío, el asistente avisa que no hay stock y el encargado corrige el lote."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -159,13 +177,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-borrar-botones.webp",
+          "src": {
+            "en": "images/chat-borrar-botones-en.webp",
+            "es": "images/chat-borrar-botones.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager asks to delete a movement, the assistant shows the exact movement with Yes and No buttons, and deletes it on Yes.",
             "es": "Conversación de WhatsApp: el encargado pide borrar un movimiento, el asistente muestra el movimiento exacto con botones Sí y No, y lo elimina al recibir el Sí."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -178,13 +199,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-fuera-de-tema.webp",
+          "src": {
+            "en": "images/chat-fuera-de-tema-en.webp",
+            "es": "images/chat-fuera-de-tema.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the manager asks for something unrelated to livestock, the assistant explains it is out of scope and then records a birth.",
             "es": "Conversación de WhatsApp: el encargado pide algo ajeno a la hacienda, el asistente explica que queda fuera de su alcance y después anota un nacimiento."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         }
@@ -205,13 +229,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-consulta-stock.webp",
+          "src": {
+            "en": "images/chat-consulta-stock-en.webp",
+            "es": "images/chat-consulta-stock.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the owner asks how many animals are on a farm and whether there were deaths this month; the assistant answers with the breakdown.",
             "es": "Conversación de WhatsApp: el dueño pregunta cuántos animales hay en un campo y si hubo muertes en el mes; el asistente responde con el detalle."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         }
@@ -238,7 +265,7 @@
             "es": "Pantalla Hacienda: total de cabezas, evolución del stock, composición por categoría y ubicación de cada categoría."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -257,7 +284,7 @@
             "es": "Pantalla Rodeos: tres rodeos con su composición, el potrero actual y los días que llevan ahí."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -276,7 +303,7 @@
             "es": "Pantalla Movimientos: filtros, cuadro de stock inicial, ingresos, egresos y stock final por categoría, y la lista de movimientos."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -295,7 +322,7 @@
             "es": "Pantalla Pastoreo: línea de tiempo de ocupación por lote y raciones por hectárea."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -314,7 +341,7 @@
             "es": "Pantalla Lluvia: total del año, barras por mes, acumulado y tabla mensual."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         }

@@ -19,7 +19,10 @@
         },
         {
           "type": "image",
-          "src": "images/como-funciona.webp",
+          "src": {
+            "en": "images/como-funciona-en.webp",
+            "es": "images/como-funciona.webp"
+          },
           "alt": {
             "en": "Diagram: each person writes in the group, the assistant records, the system calculates and the panel shows the result.",
             "es": "Esquema: cada uno escribe en el grupo, el asistente anota, el sistema calcula y el panel muestra el resultado."
@@ -60,7 +63,10 @@
         },
         {
           "type": "image",
-          "src": "images/el-acuerdo.webp",
+          "src": {
+            "en": "images/el-acuerdo-en.webp",
+            "es": "images/el-acuerdo.webp"
+          },
           "alt": {
             "en": "Diagram of the agreement: shared expenses, personal spending and savings.",
             "es": "Esquema del acuerdo: gastos comunes, gustos y ahorro."
@@ -124,13 +130,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-gasto.webp",
+          "src": {
+            "en": "images/chat-gasto-en.webp",
+            "es": "images/chat-gasto.webp"
+          },
           "alt": {
             "en": "Telegram conversation: two people record a supermarket expense and a fuel expense, and the assistant confirms each.",
             "es": "Conversación de Telegram: dos personas anotan un gasto de supermercado y uno de nafta, y el asistente confirma cada uno."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -143,13 +152,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-consulta.webp",
+          "src": {
+            "en": "images/chat-consulta-en.webp",
+            "es": "images/chat-consulta.webp"
+          },
           "alt": {
             "en": "Telegram conversation: each person asks how much they have left for personal spending and the assistant answers with the amount and how the month is going.",
             "es": "Conversación de Telegram: cada persona pregunta cuánto le queda para gustos y el asistente responde con el monto y cómo viene el mes."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -183,7 +195,7 @@
             "es": "Pantalla Resumen: cuánto queda para gustos, cuánto queda para gastos comunes y alquiler, cómo viene el ahorro y cuánto puso cada uno en la cuenta común."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -195,7 +207,7 @@
             "es": "La pantalla Resumen en el celular."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },

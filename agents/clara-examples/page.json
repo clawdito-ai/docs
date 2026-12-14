@@ -51,13 +51,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-primera-vez.webp",
+          "src": {
+            "en": "images/chat-primera-vez-en.webp",
+            "es": "images/chat-primera-vez.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: on a Sunday night a new patient asks for an appointment, Clara asks for her details, offers two times, records the appointment and sends the location.",
             "es": "Conversación de WhatsApp: un domingo a la noche una paciente nueva pide una consulta, Clara le pide sus datos, le ofrece dos horarios, registra el turno y le envía la ubicación."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -70,13 +73,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-paciente-conocido.webp",
+          "src": {
+            "en": "images/chat-paciente-conocido-en.webp",
+            "es": "images/chat-paciente-conocido.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: a returning patient asks for an appointment, Clara offers three times and records the chosen one.",
             "es": "Conversación de WhatsApp: un paciente conocido pide turno, Clara le ofrece tres horarios y registra el elegido."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -89,13 +95,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-horario-limite.webp",
+          "src": {
+            "en": "images/chat-horario-limite-en.webp",
+            "es": "images/chat-horario-limite.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the patient asks for 18:00, Clara replies that appointments run until 17:00 and offers the latest available time.",
             "es": "Conversación de WhatsApp: el paciente pide un turno a las 18, Clara responde que los turnos llegan hasta las 17 y ofrece el horario más tarde disponible."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         }
@@ -116,25 +125,31 @@
         },
         {
           "type": "image",
-          "src": "images/chat-recordatorio.webp",
+          "src": {
+            "en": "images/chat-recordatorio-en.webp",
+            "es": "images/chat-recordatorio.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the reminder for tomorrow's appointment arrives, the patient confirms and Clara records it.",
             "es": "Conversación de WhatsApp: llega el recordatorio del turno de mañana, la paciente responde que confirma y Clara lo registra."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
         {
           "type": "image",
-          "src": "images/chat-reprogramar.webp",
+          "src": {
+            "en": "images/chat-reprogramar-en.webp",
+            "es": "images/chat-reprogramar.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the patient replies RESCHEDULE to the reminder, Clara offers two options, the patient changes her mind and the appointment is moved to the new day.",
             "es": "Conversación de WhatsApp: la paciente responde REPROGRAMAR al recordatorio, Clara le ofrece dos opciones, la paciente cambia de idea y el turno queda en el nuevo día."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -147,13 +162,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-audio-cancelar.webp",
+          "src": {
+            "en": "images/chat-audio-cancelar-en.webp",
+            "es": "images/chat-audio-cancelar.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: a patient says in a voice message that she cannot make it, Clara cancels the appointment and offers times for the following week.",
             "es": "Conversación de WhatsApp: una paciente avisa por audio que no llega, Clara cancela el turno y le ofrece horarios para la semana siguiente."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -181,13 +199,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-turno-liberado.webp",
+          "src": {
+            "en": "images/chat-turno-liberado-en.webp",
+            "es": "images/chat-turno-liberado.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: Clara tells a patient that an earlier slot has opened up, the patient accepts and the appointment is moved forward.",
             "es": "Conversación de WhatsApp: Clara le avisa a un paciente que se liberó un turno antes del suyo, el paciente lo acepta y el turno se adelanta."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -229,13 +250,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-deriva.webp",
+          "src": {
+            "en": "images/chat-deriva-en.webp",
+            "es": "images/chat-deriva.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: a patient asks a clinical question, Clara says she has asked the dentist and later relays the answer.",
             "es": "Conversación de WhatsApp: un paciente hace una pregunta clínica, Clara le dice que la consultó con la doctora y más tarde le transmite la respuesta."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -248,13 +272,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-cobertura.webp",
+          "src": {
+            "en": "images/chat-cobertura-en.webp",
+            "es": "images/chat-cobertura.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: a patient asks about an insurance plan the practice does not take and Clara offers a private appointment.",
             "es": "Conversación de WhatsApp: un paciente pregunta por una obra social que el consultorio no atiende y Clara le ofrece atenderse como particular."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -267,13 +294,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-toma-control.webp",
+          "src": {
+            "en": "images/chat-toma-control-en.webp",
+            "es": "images/chat-toma-control.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: a patient sends an X-ray, someone at the practice takes over the conversation and replies instead of Clara.",
             "es": "Conversación de WhatsApp: una paciente envía una radiografía, una persona del consultorio toma la conversación y responde en lugar de Clara."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         }
@@ -294,13 +324,16 @@
         },
         {
           "type": "image",
-          "src": "images/tg-agenda-manana.webp",
+          "src": {
+            "en": "images/tg-agenda-manana-en.webp",
+            "es": "images/tg-agenda-manana.webp"
+          },
           "alt": {
             "en": "Telegram message with tomorrow's agenda: four appointments with time, patient and reason, and a notice about one unconfirmed appointment.",
             "es": "Mensaje de Telegram con la agenda de mañana: cuatro turnos con horario, paciente y motivo, y un aviso de un turno sin confirmar."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -313,13 +346,16 @@
         },
         {
           "type": "image",
-          "src": "images/tg-consulta-derivada.webp",
+          "src": {
+            "en": "images/tg-consulta-derivada-en.webp",
+            "es": "images/tg-consulta-derivada.webp"
+          },
           "alt": {
             "en": "Telegram conversation: Clawdito relays a patient's question, the dentist answers and Clawdito confirms it was sent on WhatsApp.",
             "es": "Conversación de Telegram: Clawdito transmite la consulta de un paciente, la profesional responde y Clawdito confirma que la envió por WhatsApp."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -332,13 +368,16 @@
         },
         {
           "type": "image",
-          "src": "images/tg-sobreturno.webp",
+          "src": {
+            "en": "images/tg-sobreturno-en.webp",
+            "es": "images/tg-sobreturno.webp"
+          },
           "alt": {
             "en": "Telegram conversation: Clawdito reports a patient in pain, the dentist names two extra-appointment times and later a notice arrives that the patient accepted.",
             "es": "Conversación de Telegram: Clawdito avisa de un paciente con dolor, la profesional indica dos horarios de sobreturno y más tarde llega el aviso de que el paciente aceptó."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -351,25 +390,31 @@
         },
         {
           "type": "image",
-          "src": "images/tg-cambiar-config.webp",
+          "src": {
+            "en": "images/tg-cambiar-config-en.webp",
+            "es": "images/tg-cambiar-config.webp"
+          },
           "alt": {
             "en": "Telegram conversation: the dentist asks to change Friday's hours, Clawdito shows before and after, and applies it once she says yes.",
             "es": "Conversación de Telegram: la profesional pide cambiar el horario del viernes, Clawdito muestra el antes y el después, y lo aplica al recibir el sí."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
         {
           "type": "image",
-          "src": "images/tg-programado-historial.webp",
+          "src": {
+            "en": "images/tg-programado-historial-en.webp",
+            "es": "images/tg-programado-historial.webp"
+          },
           "alt": {
             "en": "Telegram conversation: the dentist schedules a message for one patient and asks for another patient's appointment history.",
             "es": "Conversación de Telegram: la profesional programa un mensaje para una paciente y pide el historial de turnos de otro paciente."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         }

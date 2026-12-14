@@ -26,7 +26,10 @@
         },
         {
           "type": "image",
-          "src": "images/como-funciona.webp",
+          "src": {
+            "en": "images/como-funciona-en.webp",
+            "es": "images/como-funciona.webp"
+          },
           "alt": {
             "en": "Diagram: the patient writes on WhatsApp, Clara books, the calendar stays up to date and Clawdito notifies the dentist on Telegram.",
             "es": "Esquema: el paciente escribe por WhatsApp, Clara agenda, la agenda queda al día y Clawdito avisa a la profesional por Telegram."
@@ -103,7 +106,10 @@
         },
         {
           "type": "image",
-          "src": "images/beneficios.webp",
+          "src": {
+            "en": "images/beneficios-en.webp",
+            "es": "images/beneficios.webp"
+          },
           "alt": {
             "en": "Four figures: 27% of messages arrive outside office hours, 14-second response, 85% of reminders get a reply, 61% of conversations with no human intervention.",
             "es": "Cuatro datos: 27 % de los mensajes llega fuera de horario, 14 segundos de respuesta, 85 % de los recordatorios se contesta, 61 % de las conversaciones sin intervención."
@@ -163,13 +169,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-primera-vez.webp",
+          "src": {
+            "en": "images/chat-primera-vez-en.webp",
+            "es": "images/chat-primera-vez.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: on a Sunday night a new patient asks for an appointment, Clara asks for her details, offers two times, records the appointment and sends the location.",
             "es": "Conversación de WhatsApp: un domingo a la noche una paciente nueva pide una consulta, Clara le pide sus datos, le ofrece dos horarios, registra el turno y le envía la ubicación."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -182,13 +191,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-recordatorio.webp",
+          "src": {
+            "en": "images/chat-recordatorio-en.webp",
+            "es": "images/chat-recordatorio.webp"
+          },
           "alt": {
             "en": "WhatsApp conversation: the reminder for tomorrow's appointment arrives, the patient confirms and Clara records it.",
             "es": "Conversación de WhatsApp: llega el recordatorio del turno de mañana, la paciente responde que confirma y Clara lo registra."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -233,7 +245,10 @@
         },
         {
           "type": "image",
-          "src": "images/un-dia.webp",
+          "src": {
+            "en": "images/un-dia-en.webp",
+            "es": "images/un-dia.webp"
+          },
           "alt": {
             "en": "Timeline: service all day, released-slot offers from 9 to 19, follow-ups at 10, reminder at 12, second notice at 18, release of unconfirmed appointments and tomorrow's agenda at 20.",
             "es": "Línea de tiempo: atención todo el día, ofertas de horarios liberados de 9 a 19, seguimientos a las 10, recordatorio a las 12, segundo aviso a las 18, liberación de turnos sin confirmar y agenda de mañana a las 20."
@@ -260,13 +275,16 @@
         },
         {
           "type": "image",
-          "src": "images/tg-agenda-manana.webp",
+          "src": {
+            "en": "images/tg-agenda-manana-en.webp",
+            "es": "images/tg-agenda-manana.webp"
+          },
           "alt": {
             "en": "Telegram message with tomorrow's agenda: four appointments with time, patient and reason, and a notice about one unconfirmed appointment.",
             "es": "Mensaje de Telegram con la agenda de mañana: cuatro turnos con horario, paciente y motivo, y un aviso de un turno sin confirmar."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         },
@@ -500,7 +518,10 @@
       "blocks": [
         {
           "type": "image",
-          "src": "images/tres-caminos.webp",
+          "src": {
+            "en": "images/tres-caminos-en.webp",
+            "es": "images/tres-caminos.webp"
+          },
           "alt": {
             "en": "Three options: on our platform, with an implementer, or on your own, the last one in preparation.",
             "es": "Tres opciones: en nuestra plataforma, con un implementador, o por tu cuenta, esta última en preparación."

@@ -51,13 +51,16 @@
         },
         {
           "type": "image",
-          "src": "images/chat-sueldo-prestamo.webp",
+          "src": {
+            "en": "images/chat-sueldo-prestamo-en.webp",
+            "es": "images/chat-sueldo-prestamo.webp"
+          },
           "alt": {
             "en": "Telegram conversation: one person records their salary and the other a loan to a relative.",
             "es": "Conversación de Telegram: una persona registra su sueldo y la otra un préstamo a un familiar."
           },
           "caption": {
-            "en": "Example with fictional data.",
+            "en": "Example with fictional data, translated from Spanish.",
             "es": "Ejemplo con datos ficticios."
           }
         }
@@ -77,7 +80,7 @@
             "es": "Pantalla Movimientos: lista de lo anotado en el mes, agrupado por día, con filtros por persona y por destino."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -89,7 +92,7 @@
             "es": "Diálogo Anotar: destino, monto, moneda, descripción, categoría, fecha y quién lo pagó."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -101,7 +104,7 @@
             "es": "Pantalla Ahorro: ahorro personal y ahorro de los dos, acumulado y mes a mes."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -113,7 +116,7 @@
             "es": "Pantalla Patrimonio: lo que tienen y lo que deben, con cuentas, inversiones y evolución."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -125,7 +128,7 @@
             "es": "Pantalla Estadísticas: tasa de ahorro, peso del alquiler, gasto total y reparto del ingreso de cada mes."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -137,7 +140,7 @@
             "es": "Pantalla Ingresos: lo que cobró cada uno y cómo se reparte, con la opción de cerrar el mes."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         },
@@ -149,7 +152,7 @@
             "es": "Pantalla Objetivos: los porcentajes máximos para gastos comunes y gustos; el resto es el objetivo de ahorro."
           },
           "caption": {
-            "en": "Real panel screen with demo data.",
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
             "es": "Pantalla real del panel con datos de demostración."
           }
         }
