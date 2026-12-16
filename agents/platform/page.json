@@ -13,8 +13,8 @@
         {
           "type": "paragraph",
           "text": {
-            "en": "If you would rather not deal with servers, we give you a running environment with a base agent installed. You, or your implementer, configure it for the business from the panel.",
-            "es": "Si no querés ocuparte de servidores, te damos un entorno funcionando con un agente base instalado. Vos, o tu implementador, lo configuran para el negocio desde el panel."
+            "en": "We install the base agent you choose and prepare the development environment. You can connect Claude Code or Codex with your own account to modify the agent for your business.",
+            "es": "Instalamos el agente base que elijas y dejamos listo el entorno de desarrollo. Podés conectar Claude Code o Codex con tu cuenta para modificar el agente y adaptarlo al negocio."
           }
         },
         {
@@ -25,8 +25,8 @@
               "es": "Un entorno propio para cada negocio, con su dirección web."
             },
             {
-              "en": "The agent installed and the panel ready to configure.",
-              "es": "El agente instalado y el panel listo para configurar."
+              "en": "A panel to configure the agent.",
+              "es": "Un panel para configurar el agente."
             },
             {
               "en": "We handle the WhatsApp Cloud API connection for agents hosted on Clawdito after reviewing each agent.",
@@ -41,8 +41,8 @@
         {
           "type": "paragraph",
           "text": {
-            "en": "Sign-up is not open yet. When it is, terms and pricing will be published on this page.",
-            "es": "La contratación todavía no está abierta. Cuando lo esté, las condiciones y el precio se van a publicar en esta página."
+            "en": "See “Services and pricing” to check prices and request hosting. We review each request before starting.",
+            "es": "Podés consultar los precios y solicitar alojamiento en «Servicios y precios». Revisamos cada solicitud antes de empezar."
           }
         }
       ]
