@@ -403,10 +403,10 @@
         },
         {
           "type": "image",
-          "src": "images/panel-calendario-semana-v2.webp",
+          "src": "images/panel-calendario-semana-v3.webp",
           "alt": {
-            "en": "Panel screen: the week's calendar, almost full. Confirmed appointments are green and those still to be confirmed are blue, only on days that have not arrived yet.",
-            "es": "Pantalla del panel: calendario de la semana casi completo. Los turnos confirmados se ven en verde y los que falta confirmar, en azul, solo en los días que todavía no llegaron."
+            "en": "Panel screen: the week's calendar, almost full, with every appointment confirmed, in green.",
+            "es": "Pantalla del panel: calendario de la semana casi completo, con todos los turnos confirmados, en verde."
           },
           "caption": {
             "en": "Real panel screen with demo data. The panel is in Spanish.",
