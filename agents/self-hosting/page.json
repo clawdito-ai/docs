@@ -68,8 +68,8 @@
           "type": "steps",
           "items": [
             {
-              "en": "With us, no paperwork. You connect your number through Clawdito: sign in with Facebook, pick the number and it is up and running. The channel to request it is not open yet: it will be published on this page.",
-              "es": "Con nosotros, sin trámites. Conectás tu número a través de Clawdito: iniciás sesión con Facebook, elegís el número y queda funcionando. Todavía no abrimos el canal para pedirlo: lo vamos a publicar en esta página."
+              "en": "With Clawdito hosting, we install the base agent you choose and prepare a development environment where you can modify it using your Claude Code or Codex account. We only handle WhatsApp connections for agents hosted on Clawdito and review each agent first.",
+              "es": "Con alojamiento de Clawdito, instalamos el agente base que elijas y preparamos un entorno de desarrollo para que puedas modificarlo con tu cuenta de Claude Code o Codex. Solo gestionamos la conexión a WhatsApp para agentes alojados en Clawdito y tras revisar cada agente."
             },
             {
               "en": "On your own. If you prefer to use your own Meta app, follow the official WhatsApp Cloud API guide: https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
