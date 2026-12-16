@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "slug": "clara",
-  "version": "2026-12-14",
+  "version": "2026-12-16",
   "repo": null,
   "sections": [
     {
@@ -151,6 +151,68 @@
               "es": "Sabe cuándo pasar la posta: en 26 conversaciones derivó la pregunta a la profesional en lugar de responder algo que no le corresponde."
             }
           ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Statistics panel",
+        "es": "Panel de estadísticas"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "How is the practice doing this month? The statistics panel answers on a single screen: one sentence that sums up the month and four cards.",
+            "es": "¿Cómo viene el consultorio este mes? El panel de estadísticas lo responde en una sola pantalla: una frase que resume el mes y cuatro tarjetas."
+          }
+        },
+        {
+          "type": "image",
+          "src": "images/panel-estadisticas-inicio-v1.webp",
+          "alt": {
+            "en": "Home screen of the statistics panel: one sentence compares the month with the previous one and four cards show how much money was left, how many chair hours had an appointment, how many appointments were booked and how many people booked through an ad.",
+            "es": "Pantalla Inicio del panel de estadísticas: una frase compara el mes con el anterior y cuatro tarjetas muestran cuánta plata quedó, cuántas horas del sillón tuvieron turno, cuántos turnos se agendaron y cuántas personas sacaron turno por un anuncio."
+          },
+          "caption": {
+            "en": "Real panel screen with demo data. The panel is in Spanish.",
+            "es": "Pantalla real del panel con datos de demostración."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Money: how much came in, how much went out and how much was left, in pesos or in dollars.",
+              "es": "Plata: cuánto entró, cuánto salió y cuánto quedó, en pesos o en dólares."
+            },
+            {
+              "en": "Chair: how many of the opening hours had an appointment.",
+              "es": "Sillón: cuántas de las horas de atención tuvieron un turno."
+            },
+            {
+              "en": "Calendar: how many appointments were booked, how many the assistant booked and how many were lost to cancellations or to not confirming.",
+              "es": "Agenda: cuántos turnos se agendaron, cuántos agendó el asistente y cuántos se perdieron por cancelación o por no confirmar."
+            },
+            {
+              "en": "Advertising: of the people who wrote in from an ad, how many booked.",
+              "es": "Publicidad: de las personas que escribieron por un anuncio, cuántas sacaron turno."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Every number comes compared with the previous month, and a box flags anything that needs attention. Tapping a card opens the detail: income and expenses by category, appointments by day and by time, patients with the most cancellations and the result of each ad.",
+            "es": "Cada número viene comparado con el mes anterior, y un recuadro avisa si algo requiere atención. Al tocar una tarjeta se abre el detalle: ingresos y egresos por categoría, turnos por día y por horario, pacientes con más cancelaciones y el resultado de cada anuncio."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "It works on a computer or a phone, with the same email and password. It is view-only: it does not change appointments or data.",
+            "es": "Se usa desde la computadora o el celular, con el mismo email y contraseña. Es solo de consulta: no modifica turnos ni datos."
+          }
         }
       ]
     },
@@ -328,8 +390,8 @@
     },
     {
       "title": {
-        "en": "The panel",
-        "es": "El panel"
+        "en": "Calendar and chats panel",
+        "es": "Panel de agenda y chats"
       },
       "blocks": [
         {

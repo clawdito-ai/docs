@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "slug": "farm",
-  "version": "2026-12-14",
+  "version": "2026-12-16",
   "repo": null,
   "sections": [
     {
@@ -280,8 +280,8 @@
     },
     {
       "title": {
-        "en": "The panel",
-        "es": "El panel"
+        "en": "Statistics panel",
+        "es": "Panel de estadísticas"
       },
       "blocks": [
         {
