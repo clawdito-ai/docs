@@ -29,8 +29,8 @@
               "es": "El agente instalado y el panel listo para configurar."
             },
             {
-              "en": "The WhatsApp connection through Clawdito, with no paperwork.",
-              "es": "La conexión de WhatsApp a través de Clawdito, sin trámites."
+              "en": "We handle the WhatsApp Cloud API connection for agents hosted on Clawdito after reviewing each agent.",
+              "es": "Gestionamos la conexión a WhatsApp Cloud API para los agentes alojados en Clawdito, previa revisión de cada agente."
             },
             {
               "en": "Agent updates handled by us.",
@@ -61,8 +61,8 @@
               "es": "Negocios que quieren usar un agente sin instalar nada."
             },
             {
-              "en": "Implementers who configure agents for their clients and prefer not to run servers.",
-              "es": "Implementadores que configuran agentes para sus clientes y prefieren no operar servidores."
+              "en": "Implementers who configure agents for their clients and want Clawdito to manage the servers and handle the WhatsApp Cloud API setup process.",
+              "es": "Implementadores que configuran agentes para sus clientes y prefieren delegar en Clawdito la administración de los servidores y los trámites para conectar WhatsApp Cloud API."
             },
             {
               "en": "Builders who want to try their agent with real users.",
