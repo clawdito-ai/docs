@@ -188,6 +188,13 @@
           }
         },
         {
+          "type": "paragraph",
+          "text": {
+            "en": "It can connect to IOL (InvertirOnline) and Binance to show all your money in one place: investments and crypto update on their own and are added to accounts, assets and debts on the Net worth screen. The connection is read-only: it cannot buy, sell or transfer.",
+            "es": "Se puede conectar a IOL (InvertirOnline) y a Binance para ver toda la plata en un solo lugar: las inversiones y las cripto se actualizan solas y se suman a las cuentas, los bienes y las deudas en la pantalla Patrimonio. La conexión es solo de lectura: no puede comprar, vender ni transferir."
+          }
+        },
+        {
           "type": "image",
           "src": "images/panel-resumen.webp",
           "alt": {
@@ -271,8 +278,8 @@
               "es": "La vinculación de cada persona con su usuario de Telegram."
             },
             {
-              "en": "Optional: automatic reading of investment balances.",
-              "es": "Opcional: lectura automática de saldos de inversiones."
+              "en": "Optional: the connection to IOL and Binance to read investment and crypto balances.",
+              "es": "Opcional: la conexión con IOL y con Binance para leer los saldos de inversiones y cripto."
             }
           ]
         }
