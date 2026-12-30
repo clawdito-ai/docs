@@ -80,6 +80,41 @@
     },
     {
       "title": {
+        "en": "Other businesses that can use it",
+        "es": "Otros negocios que lo pueden aprovechar"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Finance started with household expenses. It can also help two people who currently write down income and expenses in a spreadsheet or a notebook.",
+            "es": "Finance nació para los gastos de una casa. También le puede servir a dos personas que hoy anotan ingresos y gastos en una planilla o en un cuaderno."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Little work: two people sharing a home, or two siblings splitting their parents' expenses.",
+              "es": "Poco trabajo: dos personas que comparten vivienda, o dos hermanos que se reparten los gastos de sus padres."
+            },
+            {
+              "en": "Some work: a small two-person business. Recording by message and seeing the month can be reused; the categories and the way of splitting change.",
+              "es": "Algo de trabajo: un emprendimiento chico de dos personas. Sirve anotar por mensaje y ver el mes; cambian las categorías y la forma de repartir."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "These are examples of what can be built starting from this agent: we have not made these adaptations yet.",
+            "es": "Son ejemplos de lo que se puede armar a partir de este agente: todavía no hicimos estas adaptaciones."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Benefits",
         "es": "Beneficios"
       },
@@ -104,8 +139,8 @@
               "es": "El panel avisa si, al ritmo actual, el mes termina por encima del objetivo."
             },
             {
-              "en": "The numbers are calculated by the system, not the language model: no made-up arithmetic.",
-              "es": "Los números los calcula el sistema, no el modelo de lenguaje: no hay cuentas inventadas."
+              "en": "The numbers are calculated by the system, not by AI: no made-up arithmetic.",
+              "es": "Los números los calcula el sistema, no la inteligencia artificial: no hay cuentas inventadas."
             },
             {
               "en": "Each person can only record under their own name: identity is taken from who sends the message.",
@@ -339,8 +374,8 @@
               "es": "Un bot de Telegram y un grupo con las dos personas."
             },
             {
-              "en": "A key from a language model provider.",
-              "es": "Una clave de un proveedor de modelos de lenguaje."
+              "en": "A key from the artificial intelligence company you choose.",
+              "es": "Una clave de la empresa de inteligencia artificial que elijas."
             },
             {
               "en": "A server with Docker and a PostgreSQL database.",
