@@ -82,6 +82,41 @@
     },
     {
       "title": {
+        "en": "Other businesses that can use it",
+        "es": "Otros negocios que lo pueden aprovechar"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Farm started as a way to count animals on a farm. It can also help anyone with things that are counted, get moved around and need someone to write them down.",
+            "es": "Farm nació para contar animales en un campo. También le puede servir a quien tenga cosas que se cuentan, cambian de lugar y alguien tiene que anotar."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Some work: plant nursery or crops by plot. The count per plot, the transfers and the rainfall can be reused; the names and the categories change.",
+              "es": "Algo de trabajo: vivero o cultivo por lotes. Sirven la cuenta por lote, los traslados y la lluvia; cambian los nombres y las categorías."
+            },
+            {
+              "en": "More work: warehouse, tools or machinery. Items in, items out and transfers reported by message can be reused; the product list and the panel screens change.",
+              "es": "Más trabajo: depósito, herramientas o maquinaria. Sirven las entradas, las salidas y los traslados contados por mensaje; cambian la lista de productos y las pantallas del panel."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "These are examples of what can be built starting from this agent: we have not made these adaptations yet.",
+            "es": "Son ejemplos de lo que se puede armar a partir de este agente: todavía no hicimos estas adaptaciones."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Measured benefits",
         "es": "Beneficios medidos"
       },
