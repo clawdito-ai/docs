@@ -93,6 +93,45 @@
     },
     {
       "title": {
+        "en": "Other businesses that can use it",
+        "es": "Otros negocios que lo pueden aprovechar"
+      },
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Clara started in a dental practice, but what she handles is not just about dentistry: answering messages, giving prices, recording something for a date and sending a reminder. If your business does that, a good part is already done.",
+            "es": "Clara nació en un consultorio odontológico, pero lo que resuelve no es solo de odontología: contestar mensajes, informar precios, anotar algo para una fecha y recordarlo. Si tu negocio hace eso, buena parte ya está resuelta."
+          }
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "en": "Little work: physiotherapy, psychology, nutrition or private lessons. It is also one person working by appointment; the services, the hours and the tone change.",
+              "es": "Poco trabajo: kinesiología, psicología, nutrición o clases particulares. También es una persona que atiende con turno; cambian los servicios, los horarios y la forma de hablar."
+            },
+            {
+              "en": "Some work: hair salon, vet or repair shop. The conversation, the appointments and the reminders can be reused; you change the details she asks for and, if several people see clients, you add a calendar for each one.",
+              "es": "Algo de trabajo: peluquería, veterinaria o taller. Sirven la conversación, los turnos y los recordatorios; cambian los datos que pide y, si atienden varias personas, hay que sumar una agenda para cada una."
+            },
+            {
+              "en": "More work: home-cooked meals, cakes or food to order. She already answers, gives prices and sends a reminder the day before; instead of an appointment she has to record an order: what, how many, for which day and to which address.",
+              "es": "Más trabajo: viandas, pastelería o comida por encargo. Ya sabe contestar, informar precios y avisar el día anterior; en lugar de un turno tiene que anotar un pedido: qué, cuántas, para qué día y a qué dirección."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "These are examples of what can be built starting from this agent: we have not made these adaptations yet.",
+            "es": "Son ejemplos de lo que se puede armar a partir de este agente: todavía no hicimos estas adaptaciones."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
         "en": "Measured benefits",
         "es": "Beneficios medidos"
       },
@@ -131,12 +170,12 @@
               "es": "Agenda fuera de horario: de 55 turnos nuevos, 15 se cerraron fuera de ese horario."
             },
             {
-              "en": "It answers in seconds: the median was 14 seconds.",
-              "es": "Responde en segundos: la mediana fue de 14 segundos."
+              "en": "It answers in seconds: half of the replies went out in 14 seconds or less.",
+              "es": "Responde en segundos: la mitad de las respuestas salió en 14 segundos o menos."
             },
             {
-              "en": "Reminders get answered: 85% got a reply, with a median of 19 minutes.",
-              "es": "Los recordatorios se contestan: el 85 % tuvo respuesta, con una mediana de 19 minutos."
+              "en": "Reminders get answered: 85% got a reply, and half of those replies came within 19 minutes.",
+              "es": "Los recordatorios se contestan: el 85 % tuvo respuesta, y la mitad de esas respuestas llegó en 19 minutos o menos."
             },
             {
               "en": "It frees up time: 61% of conversations were resolved with no person stepping in.",
@@ -433,8 +472,8 @@
               "es": "Canales: conexión de WhatsApp y de Telegram."
             },
             {
-              "en": "Model: language model provider and key.",
-              "es": "Modelo: proveedor y clave del modelo de lenguaje."
+              "en": "Model: which artificial intelligence it uses, and its key.",
+              "es": "Modelo: qué inteligencia artificial usa y su clave."
             },
             {
               "en": "Status: whether the system and each channel are working.",
